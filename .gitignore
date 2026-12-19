@@ -1,0 +1,53 @@
+# Ignore build output directory
+/build
+/export
+
+# Ignore object files and dependent files
+.o
+.d
+
+#Ignore logs folder and log files
+/logs
+.log
+
+#Ignore lock files
+.lock
+
+.bin
+.pdi
+.vitisWorkspace.json
+
+_ide/logs
+_ide/.wsdata
+# ---------------------------------------------------------------------------------------------------------------
+# Repository for WMF_CUBE and WMF_CUBE_SWIR50 (sources, scripts, results). Everything below is generated or
+# regenerable. The patterns above are the Vitis workspace template.
+
+# Other workspace components and the IDE state are not part of this repository.
+/WMF/
+/WMF_INT16/
+/_ide/
+
+# HLS work directories (csim/syn/impl/sim output, ~1 GB each), tool caches and logs
+/WMF_CUBE/WMF_CUBE/
+/WMF_CUBE_SWIR50/WMF_CUBE_SWIR50/
+.cache/
+.Xil/
+*.log
+*.jou
+*.pb
+*.out
+compile_commands.json
+__pycache__/
+
+# Test cubes (prepare_*_test_data.py regenerates them from the EMIT scene)
+*.bin
+
+# xsim flow: RTL copied from the HLS work dir and simulation output; keep only the result log
+**/vivado_sim/rtl/
+**/vivado_sim/run/*
+!**/vivado_sim/run/run_sim.out
+!**/results_100MHz/*.out
+
+# Whole-scene score arrays (compare_wmf_cube_vs_swir50.py regenerates them)
+/comparison_wmf_cube_vs_swir50/scores.npz

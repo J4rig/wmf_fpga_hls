@@ -1,0 +1,44 @@
+#ifndef WMF_CUBE_H
+#define WMF_CUBE_H
+
+#include <cstdint>
+
+// Rows (along-track lines) and bands per scene. Columns are a runtime argument.
+constexpr int WMF_ROWS = 1280;
+constexpr int WMF_BANDS = 188;
+constexpr double WMF_FILL_VALUE = -9999.0;
+constexpr float WMF_RADIANCE_FILL = -9999.0f;
+
+// int16 quantisation range, same as covariance_dtype.ipynb / wmf_utils.compute_covariance.
+constexpr int WMF_Q_MAX = 32767;
+constexpr int WMF_Q_MIN = -32768;
+
+// Parallel int16 multiply-accumulate lanes in the covariance stage.
+constexpr int WMF_COV_LANES = 32;
+// Interleaved partial sums used to pipeline double-precision dot products at II=1
+// (must be >= the latency of a double add at the target clock).
+constexpr int WMF_PARTIAL_SUMS = 8;
+
+// Largest cube the C/RTL co-simulation testbench uses (only sizes the m_axi depth pragmas).
+#define WMF_COSIM_MAX_COLS 4
+#define WMF_COSIM_RADIANCE_DEPTH (1280 * WMF_COSIM_MAX_COLS * 188)
+#define WMF_COSIM_SCORES_DEPTH (1280 * WMF_COSIM_MAX_COLS)
+
+// Wide matched filter with int16 covariance for a whole EMIT cube.
+//
+// radiance_*      : the same buffer passed four times (one AXI master per pipeline stage), float32,
+//                   layout [WMF_ROWS][num_cols][WMF_BANDS] (= EMIT radiance restricted to the WMF bands,
+//                   as returned by EMITImage.read_from_bands(...).load_raw(transpose=False)).
+//                   A pixel is invalid when its first band equals WMF_RADIANCE_FILL.
+// target_spectrum : [WMF_BANDS] methane target spectrum k.
+// scores          : [WMF_ROWS][num_cols] WMF output, WMF_FILL_VALUE where invalid.
+void wmf_cube(
+    const float* radiance_mean,
+    const float* radiance_amax,
+    const float* radiance_cov,
+    const float* radiance_score,
+    const double* target_spectrum,
+    double* scores,
+    int num_cols);
+
+#endif

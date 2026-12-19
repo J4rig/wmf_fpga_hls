@@ -1,0 +1,40 @@
+wmf_cube_swir50_vivado2.bin: 1280x2x50, memory image 536576 bytes (spectrum @0x7d000, scores @0x7e000)
+
+****** xsim v2025.2 (64-bit)
+  **** SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+  **** IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+  **** SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+  **** Start of session at: Sat Dec 19 12:18:48 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/tb_wmf_cube_swir50_sim/xsim_script.tcl
+# xsim {tb_wmf_cube_swir50_sim} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+Loading memory image (536576 bytes)...
+Starting wmf_cube_swir50: 2 columns
+[1250498000] progress: 250000 cycles
+[2500498000] progress: 500000 cycles
+[3298953000] column 0 finished at cycle 659691
+[3750498000] progress: 750000 cycles
+[4458283000] column 1 finished at cycle 891557
+// Interrupt Monitor : interrupt for ap_done detected @ "4458313000"
+ap_done after 891565 cycles (4.458 ms at 200 MHz)
+control register: 0x0000020e
+interval column 0 -> 1: 231866 cycles
+Wrote scores_rtl.hex
+$finish called at time : 4458337500 ps : File "/home/jakub/Thesis/Vitis/WMF_CUBE_SWIR50/vivado_sim/tb_wmf_cube_swir50.sv" Line 185
+run: Time (s): cpu = 00:00:00.36 ; elapsed = 00:42:11 . Memory (MB): peak = 1415.102 ; gain = 0.000 ; free physical = 9820 ; free virtual = 15155
+exit
+INFO: xsimkernel Simulation Memory Usage: 387996 KB (Peak: 438168 KB), Simulation CPU Usage: 2532030 ms
+INFO: [Common 17-206] Exiting xsim at Sat Dec 19 13:01:02 2026...
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 42:15.84
+	Maximum resident set size (kbytes): 789960
+cube 1280x2
+RTL vs Python int16      valid pixels 2260, fill mask identical True, mean|d| 5.635e-13, max|d| 4.541e-12
+                         failed pixels 0
+RTL vs Python float64    valid pixels 2260, fill mask identical True, mean|d| 4.847e-05, max|d| 2.924e-04
+  column 0: 1280 valid rows
+  column 1: 980 valid rows
+PASS
