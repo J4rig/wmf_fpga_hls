@@ -1,0 +1,325 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version      : Vivado v.2025.2 (lin64) Build 6299465 Fri Nov 14 12:34:56 MST 2025
+| Date              : Sun Dec 20 10:40:19 2026
+| Host              : jakub-linux running 64-bit Ubuntu 22.04.5 LTS
+| Command           : report_timing_summary -file ./report/wmf_cube_swir50_timing_routed.rpt
+| Design            : bd_0_wrapper
+| Device            : xczu7ev-ffvc1156
+| Speed File        : -2  PRODUCTION 1.30 05-15-2022
+| Design State      : Routed
+| Temperature Grade : E
+--------------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Summary Report
+
+------------------------------------------------------------------------------------------------
+| Timer Settings
+| --------------
+------------------------------------------------------------------------------------------------
+
+  Enable Multi Corner Analysis               :  Yes
+  Enable Pessimism Removal                   :  Yes
+  Pessimism Removal Resolution               :  Nearest Common Node
+  Enable Input Delay Default Clock           :  No
+  Enable Preset / Clear Arcs                 :  No
+  Disable Flight Delays                      :  No
+  Ignore I/O Paths                           :  No
+  Timing Early Launch at Borrowing Latches   :  No
+  Borrow Time for Max Delay Exceptions       :  Yes
+  Merge Timing Exceptions                    :  Yes
+  Inter-SLR Compensation                     :  Conservative
+
+  Corner  Analyze    Analyze    
+  Name    Max Paths  Min Paths  
+  ------  ---------  ---------  
+  Slow    Yes        Yes        
+  Fast    Yes        Yes        
+
+
+------------------------------------------------------------------------------------------------
+| Report Methodology
+| ------------------
+------------------------------------------------------------------------------------------------
+
+Rule       Severity  Description                    Violations  
+---------  --------  -----------------------------  ----------  
+TIMING-18  Warning   Missing input or output delay  713         
+
+Note: This report is based on the most recent report_methodology run and may not be up-to-date. Run report_methodology on the current design for the latest report.
+
+
+
+check_timing report
+
+Table of Contents
+-----------------
+1. checking no_clock (0)
+2. checking constant_clock (0)
+3. checking pulse_width_clock (0)
+4. checking unconstrained_internal_endpoints (0)
+5. checking no_input_delay (229)
+6. checking no_output_delay (458)
+7. checking multiple_clock (0)
+8. checking generated_clocks (0)
+9. checking loops (0)
+10. checking partial_input_delay (0)
+11. checking partial_output_delay (0)
+12. checking latch_loops (0)
+
+1. checking no_clock (0)
+------------------------
+ There are 0 register/latch pins with no clock.
+
+
+2. checking constant_clock (0)
+------------------------------
+ There are 0 register/latch pins with constant_clock.
+
+
+3. checking pulse_width_clock (0)
+---------------------------------
+ There are 0 register/latch pins which need pulse_width check
+
+
+4. checking unconstrained_internal_endpoints (0)
+------------------------------------------------
+ There are 0 pins that are not constrained for maximum delay.
+
+ There are 0 pins that are not constrained for maximum delay due to constant clock.
+
+
+5. checking no_input_delay (229)
+--------------------------------
+ There are 229 input ports with no input delay specified. (HIGH)
+
+ There are 0 input ports with no input delay but user has a false path constraint.
+
+
+6. checking no_output_delay (458)
+---------------------------------
+ There are 458 ports with no output delay specified. (HIGH)
+
+ There are 0 ports with no output delay but user has a false path constraint
+
+ There are 0 ports with no output delay but with a timing clock defined on it or propagating through it
+
+
+7. checking multiple_clock (0)
+------------------------------
+ There are 0 register/latch pins with multiple clocks.
+
+
+8. checking generated_clocks (0)
+--------------------------------
+ There are 0 generated clocks that are not connected to a clock source.
+
+
+9. checking loops (0)
+---------------------
+ There are 0 combinational loops in the design.
+
+
+10. checking partial_input_delay (0)
+------------------------------------
+ There are 0 input ports with partial input delay specified.
+
+
+11. checking partial_output_delay (0)
+-------------------------------------
+ There are 0 ports with partial output delay specified.
+
+
+12. checking latch_loops (0)
+----------------------------
+ There are 0 combinational latch loops in the design through latch input
+
+
+
+------------------------------------------------------------------------------------------------
+| Design Timing Summary
+| ---------------------
+------------------------------------------------------------------------------------------------
+
+    WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints     WPWS(ns)     TPWS(ns)  TPWS Failing Endpoints  TPWS Total Endpoints  
+    -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------     --------     --------  ----------------------  --------------------  
+      3.791        0.000                      0                97215        0.017        0.000                      0                97215        4.300        0.000                       0                 41464  
+
+
+All user specified timing constraints are met.
+
+
+------------------------------------------------------------------------------------------------
+| Clock Summary
+| -------------
+------------------------------------------------------------------------------------------------
+
+Clock   Waveform(ns)       Period(ns)      Frequency(MHz)
+-----   ------------       ----------      --------------
+ap_clk  {0.000 5.000}      10.000          100.000         
+
+
+------------------------------------------------------------------------------------------------
+| Intra Clock Table
+| -----------------
+------------------------------------------------------------------------------------------------
+
+Clock             WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints     WPWS(ns)     TPWS(ns)  TPWS Failing Endpoints  TPWS Total Endpoints  
+-----             -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------     --------     --------  ----------------------  --------------------  
+ap_clk              3.791        0.000                      0                97215        0.017        0.000                      0                97215        4.300        0.000                       0                 41464  
+
+
+------------------------------------------------------------------------------------------------
+| Inter Clock Table
+| -----------------
+------------------------------------------------------------------------------------------------
+
+From Clock    To Clock          WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints  
+----------    --------          -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------  
+
+
+------------------------------------------------------------------------------------------------
+| Other Path Groups Table
+| -----------------------
+------------------------------------------------------------------------------------------------
+
+Path Group    From Clock    To Clock          WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints  
+----------    ----------    --------          -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------  
+
+
+------------------------------------------------------------------------------------------------
+| Timing Details
+| --------------
+------------------------------------------------------------------------------------------------
+
+
+---------------------------------------------------------------------------------------------------
+From Clock:  ap_clk
+  To Clock:  ap_clk
+
+Setup :            0  Failing Endpoints,  Worst Slack        3.791ns,  Total Violation        0.000ns
+Hold  :            0  Failing Endpoints,  Worst Slack        0.017ns,  Total Violation        0.000ns
+PW    :            0  Failing Endpoints,  Worst Slack        4.300ns,  Total Violation        0.000ns
+---------------------------------------------------------------------------------------------------
+
+
+Max Delay Paths
+--------------------------------------------------------------------------------------
+Slack (MET) :             3.791ns  (required time - arrival time)
+  Source:                 bd_0_i/hls_inst/inst/p_anonymous_namespace_stage_covariance_U0/grp_p_anonymous_namespace_stage_covariance_Pipeline_covariance_update_fu_587/trunc_ln280_2_reg_2902_reg[2]/C
+                            (rising edge-triggered cell FDRE clocked by ap_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            bd_0_i/hls_inst/inst/p_anonymous_namespace_stage_covariance_U0/grp_p_anonymous_namespace_stage_covariance_Pipeline_covariance_update_fu_587/mac_muladd_16s_16s_48s_48_4_1_U153/wmf_cube_swir50_mac_muladd_16s_16s_48s_48_4_1_DSP48_0_U/p_reg_reg/DSP_A_B_DATA_INST/B[16]
+                            (rising edge-triggered cell DSP_A_B_DATA clocked by ap_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             ap_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (ap_clk rise@10.000ns - ap_clk rise@0.000ns)
+  Data Path Delay:        5.933ns  (logic 0.201ns (3.388%)  route 5.732ns (96.612%))
+  Logic Levels:           2  (LUT6=1 MUXF7=1)
+  Clock Path Skew:        0.014ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.043ns = ( 10.043 - 10.000 ) 
+    Source Clock Delay      (SCD):    0.029ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock ap_clk rise edge)     0.000     0.000 r  
+                                                      0.000     0.000 r  ap_clk (IN)
+                         net (fo=41971, unset)        0.029     0.029    bd_0_i/hls_inst/inst/p_anonymous_namespace_stage_covariance_U0/grp_p_anonymous_namespace_stage_covariance_Pipeline_covariance_update_fu_587/ap_clk
+    SLICE_X60Y220        FDRE                                         r  bd_0_i/hls_inst/inst/p_anonymous_namespace_stage_covariance_U0/grp_p_anonymous_namespace_stage_covariance_Pipeline_covariance_update_fu_587/trunc_ln280_2_reg_2902_reg[2]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X60Y220        FDRE (Prop_EFF_SLICEL_C_Q)
+                                                      0.079     0.108 r  bd_0_i/hls_inst/inst/p_anonymous_namespace_stage_covariance_U0/grp_p_anonymous_namespace_stage_covariance_Pipeline_covariance_update_fu_587/trunc_ln280_2_reg_2902_reg[2]/Q
+                         net (fo=64, routed)          1.848     1.956    bd_0_i/hls_inst/inst/p_anonymous_namespace_stage_covariance_U0/grp_p_anonymous_namespace_stage_covariance_Pipeline_covariance_update_fu_587/trunc_ln280_2_reg_2902[2]
+    SLICE_X72Y218        MUXF7 (Prop_F7MUX_AB_SLICEL_S_O)
+                                                      0.072     2.028 r  bd_0_i/hls_inst/inst/p_anonymous_namespace_stage_covariance_U0/grp_p_anonymous_namespace_stage_covariance_Pipeline_covariance_update_fu_587/p_reg_reg_i_19/O
+                         net (fo=1, routed)           0.349     2.377    bd_0_i/hls_inst/inst/p_anonymous_namespace_stage_covariance_U0/grp_p_anonymous_namespace_stage_covariance_Pipeline_covariance_update_fu_587/p_reg_reg_i_19_n_5
+    SLICE_X68Y222        LUT6 (Prop_D6LUT_SLICEL_I1_O)
+                                                      0.050     2.427 r  bd_0_i/hls_inst/inst/p_anonymous_namespace_stage_covariance_U0/grp_p_anonymous_namespace_stage_covariance_Pipeline_covariance_update_fu_587/p_reg_reg_i_2/O
+                         net (fo=96, routed)          3.535     5.962    bd_0_i/hls_inst/inst/p_anonymous_namespace_stage_covariance_U0/grp_p_anonymous_namespace_stage_covariance_Pipeline_covariance_update_fu_587/mac_muladd_16s_16s_48s_48_4_1_U153/wmf_cube_swir50_mac_muladd_16s_16s_48s_48_4_1_DSP48_0_U/p_reg_reg/B[16]
+    DSP48E2_X0Y98        DSP_A_B_DATA                                 r  bd_0_i/hls_inst/inst/p_anonymous_namespace_stage_covariance_U0/grp_p_anonymous_namespace_stage_covariance_Pipeline_covariance_update_fu_587/mac_muladd_16s_16s_48s_48_4_1_U153/wmf_cube_swir50_mac_muladd_16s_16s_48s_48_4_1_DSP48_0_U/p_reg_reg/DSP_A_B_DATA_INST/B[16]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock ap_clk rise edge)    10.000    10.000 r  
+                                                      0.000    10.000 r  ap_clk (IN)
+                         net (fo=41971, unset)        0.043    10.043    bd_0_i/hls_inst/inst/p_anonymous_namespace_stage_covariance_U0/grp_p_anonymous_namespace_stage_covariance_Pipeline_covariance_update_fu_587/mac_muladd_16s_16s_48s_48_4_1_U153/wmf_cube_swir50_mac_muladd_16s_16s_48s_48_4_1_DSP48_0_U/p_reg_reg/CLK
+    DSP48E2_X0Y98        DSP_A_B_DATA                                 r  bd_0_i/hls_inst/inst/p_anonymous_namespace_stage_covariance_U0/grp_p_anonymous_namespace_stage_covariance_Pipeline_covariance_update_fu_587/mac_muladd_16s_16s_48s_48_4_1_U153/wmf_cube_swir50_mac_muladd_16s_16s_48s_48_4_1_DSP48_0_U/p_reg_reg/DSP_A_B_DATA_INST/CLK
+                         clock pessimism              0.000    10.043    
+                         clock uncertainty           -0.035    10.008    
+    DSP48E2_X0Y98        DSP_A_B_DATA (Setup_DSP_A_B_DATA_DSP48E2_CLK_B[16])
+                                                     -0.254     9.754    bd_0_i/hls_inst/inst/p_anonymous_namespace_stage_covariance_U0/grp_p_anonymous_namespace_stage_covariance_Pipeline_covariance_update_fu_587/mac_muladd_16s_16s_48s_48_4_1_U153/wmf_cube_swir50_mac_muladd_16s_16s_48s_48_4_1_DSP48_0_U/p_reg_reg/DSP_A_B_DATA_INST
+  -------------------------------------------------------------------
+                         required time                          9.754    
+                         arrival time                          -5.962    
+  -------------------------------------------------------------------
+                         slack                                  3.791    
+
+
+
+
+
+Min Delay Paths
+--------------------------------------------------------------------------------------
+Slack (MET) :             0.017ns  (arrival time - required time)
+  Source:                 bd_0_wrapper/bd_0/bd_0_hls_inst_0/bd_0_hls_inst_0_wmf_cube_swir50/bd_0_hls_inst_0_wmf_cube_swir50_p_anonymous_namespace_stage_solve/bd_0_hls_inst_0_wmf_cube_swir50_p_anonymous_namespace_stage_solve_Outline_cholesky_pivots/bd_0_hls_inst_0_wmf_cube_swir50_ddiv_64ns_64ns_64_22_no_dsp_1/bd_0_hls_inst_0_wmf_cube_swir50_ddiv_64ns_64ns_64_22_no_dsp_1_ip__8/<hidden>/<hidden>/<hidden>/<hidden>
+                            (rising edge-triggered cell FDRE clocked by ap_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            bd_0_i/hls_inst/inst/p_anonymous_namespace_stage_solve_U0/inverse_diagonal_U/ram_reg_0_63_46_46/SP/I
+                            (rising edge-triggered cell RAMS64E clocked by ap_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             ap_clk
+  Path Type:              Hold (Min at Slow Process Corner)
+  Requirement:            0.000ns  (ap_clk rise@0.000ns - ap_clk rise@0.000ns)
+  Data Path Delay:        0.127ns  (logic 0.058ns (45.524%)  route 0.069ns (54.476%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.037ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.057ns
+    Source Clock Delay      (SCD):    0.020ns
+    Clock Pessimism Removal (CPR):    -0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock ap_clk rise edge)     0.000     0.000 r  
+                                                      0.000     0.000 r  ap_clk (IN)
+                         net (fo=41971, unset)        0.020     0.020    bd_0_wrapper/bd_0/bd_0_hls_inst_0/bd_0_hls_inst_0_wmf_cube_swir50/bd_0_hls_inst_0_wmf_cube_swir50_p_anonymous_namespace_stage_solve/bd_0_hls_inst_0_wmf_cube_swir50_p_anonymous_namespace_stage_solve_Outline_cholesky_pivots/bd_0_hls_inst_0_wmf_cube_swir50_ddiv_64ns_64ns_64_22_no_dsp_1/bd_0_hls_inst_0_wmf_cube_swir50_ddiv_64ns_64ns_64_22_no_dsp_1_ip__8/<hidden>/<hidden>/<hidden>/<hidden>
+    SLICE_X87Y262        FDRE                                         r  bd_0_wrapper/bd_0/bd_0_hls_inst_0/bd_0_hls_inst_0_wmf_cube_swir50/bd_0_hls_inst_0_wmf_cube_swir50_p_anonymous_namespace_stage_solve/bd_0_hls_inst_0_wmf_cube_swir50_p_anonymous_namespace_stage_solve_Outline_cholesky_pivots/bd_0_hls_inst_0_wmf_cube_swir50_ddiv_64ns_64ns_64_22_no_dsp_1/bd_0_hls_inst_0_wmf_cube_swir50_ddiv_64ns_64ns_64_22_no_dsp_1_ip__8/<hidden>/<hidden>/<hidden>/<hidden>
+  -------------------------------------------------------------------    -------------------
+    SLICE_X87Y262        FDRE (Prop_CFF_SLICEL_C_Q)
+                                                      0.058     0.078 r  bd_0_wrapper/bd_0/bd_0_hls_inst_0/bd_0_hls_inst_0_wmf_cube_swir50/bd_0_hls_inst_0_wmf_cube_swir50_p_anonymous_namespace_stage_solve/bd_0_hls_inst_0_wmf_cube_swir50_p_anonymous_namespace_stage_solve_Outline_cholesky_pivots/bd_0_hls_inst_0_wmf_cube_swir50_ddiv_64ns_64ns_64_22_no_dsp_1/bd_0_hls_inst_0_wmf_cube_swir50_ddiv_64ns_64ns_64_22_no_dsp_1_ip__8/<hidden>/<hidden>/<hidden>/<hidden>
+                         net (fo=2, routed)           0.069     0.147    bd_0_i/hls_inst/inst/p_anonymous_namespace_stage_solve_U0/inverse_diagonal_U/ram_reg_0_63_46_46/D
+    SLICE_X88Y261        RAMS64E                                      r  bd_0_i/hls_inst/inst/p_anonymous_namespace_stage_solve_U0/inverse_diagonal_U/ram_reg_0_63_46_46/SP/I
+  -------------------------------------------------------------------    -------------------
+
+                         (clock ap_clk rise edge)     0.000     0.000 r  
+                                                      0.000     0.000 r  ap_clk (IN)
+                         net (fo=41971, unset)        0.057     0.057    bd_0_i/hls_inst/inst/p_anonymous_namespace_stage_solve_U0/inverse_diagonal_U/ram_reg_0_63_46_46/WCLK
+    SLICE_X88Y261        RAMS64E                                      r  bd_0_i/hls_inst/inst/p_anonymous_namespace_stage_solve_U0/inverse_diagonal_U/ram_reg_0_63_46_46/SP/CLK
+                         clock pessimism              0.000     0.057    
+    SLICE_X88Y261        RAMS64E (Hold_H6LUT_SLICEM_CLK_I)
+                                                      0.073     0.130    bd_0_i/hls_inst/inst/p_anonymous_namespace_stage_solve_U0/inverse_diagonal_U/ram_reg_0_63_46_46/SP
+  -------------------------------------------------------------------
+                         required time                         -0.130    
+                         arrival time                           0.147    
+  -------------------------------------------------------------------
+                         slack                                  0.017    
+
+
+
+
+
+Pulse Width Checks
+--------------------------------------------------------------------------------------
+Clock Name:         ap_clk
+Waveform(ns):       { 0.000 5.000 }
+Period(ns):         10.000
+Sources:            { ap_clk }
+
+Check Type        Corner  Lib Pin      Reference Pin  Required(ns)  Actual(ns)  Slack(ns)  Location       Pin
+Min Period        n/a     URAM288/CLK  n/a            2.000         10.000      8.000      URAM288_X0Y68  bd_0_i/hls_inst/inst/p_anonymous_namespace_stage_covariance_U0/accumulator_10_U/ram_reg_uram_0/CLK
+Low Pulse Width   Slow    URAM288/CLK  n/a            0.700         5.000       4.300      URAM288_X0Y68  bd_0_i/hls_inst/inst/p_anonymous_namespace_stage_covariance_U0/accumulator_10_U/ram_reg_uram_0/CLK
+High Pulse Width  Slow    URAM288/CLK  n/a            0.700         5.000       4.300      URAM288_X0Y68  bd_0_i/hls_inst/inst/p_anonymous_namespace_stage_covariance_U0/accumulator_10_U/ram_reg_uram_0/CLK
+
+
+

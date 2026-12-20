@@ -1,0 +1,150 @@
+{
+  "device": "xczu7ev-ffvc1156-2-e",
+  "device_totals": {
+    "LUT": 230400,
+    "FF": 460800,
+    "DSP": 1728,
+    "BRAM36": 312,
+    "URAM": 96
+  },
+  "scene_columns": 1242,
+  "notes": [
+    "scene time = first-column cycles + 1241 x column interval (xsim, zero-latency memory model)",
+    "WMF_CUBE cycles were simulated on the xczu4cg build, not re-simulated for xczu7ev (cycles_source)",
+    "power = Vivado report_power after route, vectorless (default toggle rates), confidence Medium",
+    "BRAM18 = HLS 'BRAM' count (18 Kb blocks); utilisation uses 312 RAMB36 tiles"
+  ],
+  "resources": [
+    "LUT",
+    "FF",
+    "DSP",
+    "BRAM",
+    "URAM"
+  ],
+  "builds": [
+    {
+      "name": "WMF_CUBE @ 100 MHz",
+      "component": "WMF_CUBE",
+      "bands": 188,
+      "wavelength_nm": [
+        977.0,
+        2441.2
+      ],
+      "clock_ns": 10,
+      "hls_fmax_mhz": 136.99,
+      "post_route_ns": 6.088,
+      "LUT": 44242,
+      "FF": 35884,
+      "DSP": 105,
+      "BRAM18": 50,
+      "URAM": 37,
+      "power_w": 1.43,
+      "dynamic_w": 0.831,
+      "first_column_cycles": 3259259,
+      "interval_cycles": 1208613,
+      "csim_max_abs_vs_int16": 8.375e-11,
+      "rtl_max_abs_vs_int16": 3.835e-11,
+      "rtl_mean_abs_vs_int16": 5.782e-12,
+      "rtl_max_abs_vs_float64": 0.003133,
+      "xsim_wall": "6 h 19 min",
+      "scene_cycles": 1503147992,
+      "column_ms": 12.0861,
+      "scene_seconds": 15.0315,
+      "scene_joules": 21.495,
+      "max_clock_mhz": 164.3,
+      "utilisation_percent": {
+        "LUT": 19.202256944444443,
+        "FF": 7.787326388888889,
+        "DSP": 6.076388888888889,
+        "BRAM": 8.012820512820513,
+        "URAM": 38.541666666666664
+      },
+      "reports": "WMF_CUBE/results_zcu104_100MHz",
+      "post_synth_ns": 5.133,
+      "cycles_source": "xczu4cg RTL sim"
+    },
+    {
+      "name": "SWIR50 @ 100 MHz",
+      "component": "WMF_CUBE_SWIR50",
+      "bands": 50,
+      "wavelength_nm": [
+        2123.0,
+        2485.5
+      ],
+      "clock_ns": 10,
+      "hls_fmax_mhz": 136.99,
+      "post_route_ns": 6.209,
+      "LUT": 45707,
+      "FF": 37379,
+      "DSP": 101,
+      "BRAM18": 10,
+      "URAM": 33,
+      "power_w": 1.435,
+      "dynamic_w": 0.836,
+      "first_column_cycles": 564315,
+      "interval_cycles": 203624,
+      "csim_max_abs_vs_int16": 4.543e-12,
+      "rtl_max_abs_vs_int16": 4.543e-12,
+      "rtl_mean_abs_vs_int16": 5.635e-13,
+      "rtl_max_abs_vs_float64": 0.0002924,
+      "xsim_wall": "39 min",
+      "scene_cycles": 253261699,
+      "column_ms": 2.0362,
+      "scene_seconds": 2.5326,
+      "scene_joules": 3.634,
+      "max_clock_mhz": 161.1,
+      "utilisation_percent": {
+        "LUT": 19.83810763888889,
+        "FF": 8.111762152777779,
+        "DSP": 5.844907407407407,
+        "BRAM": 1.6025641025641026,
+        "URAM": 34.375
+      },
+      "reports": "WMF_CUBE_SWIR50/results_zcu104_100MHz",
+      "post_synth_ns": 4.471,
+      "cycles_source": "xczu7ev RTL sim"
+    },
+    {
+      "name": "SWIR50 @ 200 MHz",
+      "component": "WMF_CUBE_SWIR50",
+      "bands": 50,
+      "wavelength_nm": [
+        2123.0,
+        2485.5
+      ],
+      "clock_ns": 5,
+      "hls_fmax_mhz": 273.97,
+      "post_route_ns": 4.445,
+      "LUT": 53042,
+      "FF": 74628,
+      "DSP": 125,
+      "BRAM18": 10,
+      "URAM": 33,
+      "power_w": 2.545,
+      "dynamic_w": 1.94,
+      "first_column_cycles": 620392,
+      "interval_cycles": 221625,
+      "csim_max_abs_vs_int16": 4.541e-12,
+      "rtl_max_abs_vs_int16": 4.541e-12,
+      "rtl_mean_abs_vs_int16": 5.635e-13,
+      "rtl_max_abs_vs_float64": 0.0002924,
+      "xsim_wall": "40 min",
+      "scene_cycles": 275657017,
+      "column_ms": 1.1081,
+      "scene_seconds": 1.3783,
+      "scene_joules": 3.508,
+      "max_clock_mhz": 225.0,
+      "utilisation_percent": {
+        "LUT": 23.02170138888889,
+        "FF": 16.1953125,
+        "DSP": 7.233796296296297,
+        "BRAM": 1.6025641025641026,
+        "URAM": 34.375
+      },
+      "reports": "WMF_CUBE_SWIR50/results_zcu104_200MHz",
+      "post_synth_ns": 3.28,
+      "cycles_source": "xczu7ev RTL sim"
+    }
+  ],
+  "board": "ZCU104"
+}

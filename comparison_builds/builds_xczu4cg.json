@@ -1,0 +1,139 @@
+{
+  "device": "xczu4cg-sfvc784-1-e",
+  "device_totals": {
+    "LUT": 87840,
+    "FF": 175680,
+    "DSP": 728,
+    "BRAM36": 128,
+    "URAM": 48
+  },
+  "scene_columns": 1242,
+  "notes": [
+    "scene time = first-column cycles + 1241 x column interval (xsim, zero-latency memory model)",
+    "power = Vivado report_power after route, vectorless (default toggle rates), confidence Medium",
+    "BRAM18 = HLS 'BRAM' count (18 Kb blocks); utilisation uses 128 RAMB36 tiles"
+  ],
+  "resources": [
+    "LUT",
+    "FF",
+    "DSP",
+    "BRAM",
+    "URAM"
+  ],
+  "builds": [
+    {
+      "name": "WMF_CUBE @ 100 MHz",
+      "component": "WMF_CUBE",
+      "bands": 188,
+      "wavelength_nm": [
+        977.0,
+        2441.2
+      ],
+      "clock_ns": 10,
+      "hls_fmax_mhz": 136.02,
+      "post_route_ns": 7.344,
+      "LUT": 43887,
+      "FF": 37391,
+      "DSP": 105,
+      "BRAM18": 50,
+      "URAM": 37,
+      "power_w": 1.126,
+      "dynamic_w": 0.799,
+      "first_column_cycles": 3259259,
+      "interval_cycles": 1208613,
+      "csim_max_abs_vs_int16": 8.375e-11,
+      "rtl_max_abs_vs_int16": 3.835e-11,
+      "rtl_mean_abs_vs_int16": 5.782e-12,
+      "rtl_max_abs_vs_float64": 0.003133,
+      "xsim_wall": "6 h 19 min",
+      "scene_cycles": 1503147992,
+      "column_ms": 12.0861,
+      "scene_seconds": 15.0315,
+      "scene_joules": 16.925,
+      "max_clock_mhz": 136.2,
+      "utilisation_percent": {
+        "LUT": 49.96243169398907,
+        "FF": 21.28358378870674,
+        "DSP": 14.423076923076923,
+        "BRAM": 19.53125,
+        "URAM": 77.08333333333333
+      }
+    },
+    {
+      "name": "SWIR50 @ 100 MHz",
+      "component": "WMF_CUBE_SWIR50 (results_xczu4cg_100MHz/)",
+      "bands": 50,
+      "wavelength_nm": [
+        2123.0,
+        2485.5
+      ],
+      "clock_ns": 10,
+      "hls_fmax_mhz": 136.02,
+      "post_route_ns": 6.359,
+      "LUT": 45532,
+      "FF": 39099,
+      "DSP": 101,
+      "BRAM18": 10,
+      "URAM": 33,
+      "power_w": 1.169,
+      "dynamic_w": 0.843,
+      "first_column_cycles": 569012,
+      "interval_cycles": 204905,
+      "csim_max_abs_vs_int16": 4.543e-12,
+      "rtl_max_abs_vs_int16": 4.543e-12,
+      "rtl_mean_abs_vs_int16": 5.635e-13,
+      "rtl_max_abs_vs_float64": 0.0002924,
+      "xsim_wall": "1 h 11 min (shared CPU)",
+      "scene_cycles": 254856117,
+      "column_ms": 2.049,
+      "scene_seconds": 2.5486,
+      "scene_joules": 2.979,
+      "max_clock_mhz": 157.3,
+      "utilisation_percent": {
+        "LUT": 51.8351548269581,
+        "FF": 22.25580601092896,
+        "DSP": 13.873626373626374,
+        "BRAM": 3.90625,
+        "URAM": 68.75
+      }
+    },
+    {
+      "name": "SWIR50 @ 200 MHz",
+      "component": "WMF_CUBE_SWIR50",
+      "bands": 50,
+      "wavelength_nm": [
+        2123.0,
+        2485.5
+      ],
+      "clock_ns": 5,
+      "hls_fmax_mhz": 253.61,
+      "post_route_ns": 4.198,
+      "LUT": 52999,
+      "FF": 78713,
+      "DSP": 125,
+      "BRAM18": 10,
+      "URAM": 33,
+      "power_w": 2.215,
+      "dynamic_w": 1.881,
+      "first_column_cycles": 659691,
+      "interval_cycles": 231866,
+      "csim_max_abs_vs_int16": 4.541e-12,
+      "rtl_max_abs_vs_int16": 4.541e-12,
+      "rtl_mean_abs_vs_int16": 5.635e-13,
+      "rtl_max_abs_vs_float64": 0.0002924,
+      "xsim_wall": "42 min",
+      "scene_cycles": 288405397,
+      "column_ms": 1.1593,
+      "scene_seconds": 1.442,
+      "scene_joules": 3.194,
+      "max_clock_mhz": 238.2,
+      "utilisation_percent": {
+        "LUT": 60.3358378870674,
+        "FF": 44.80475865209472,
+        "DSP": 17.17032967032967,
+        "BRAM": 3.90625,
+        "URAM": 68.75
+      }
+    }
+  ]
+}
