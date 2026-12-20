@@ -1,0 +1,504 @@
+================================================================
+== Vivado Place & Route Results
+================================================================
++ General Information:
+    * Date:            Sun Dec 20 10:20:05 CET 2026
+    * Version:         2025.2 (Build 6295257 on Nov 14 2025)
+    * Project:         WMF_CUBE_SWIR50
+    * Solution:        hls (Vivado IP Flow Target)
+    * Product family:  zynquplus
+    * Target device:   xczu7ev-ffvc1156-2-e
+
+
+================================================================
+== Run Constraints & Options
+================================================================
++ Design Constraints & Options:
+    * Place & Route target clock:  5 ns
+    * C-Synthesis target clock:    5 ns
+    * C-Synthesis uncertainty:     27%
+
++ RTL Synthesis Options:
+    * config_export -vivado_synth_strategy:     default
+    * config_export -vivado_synth_design_args:  -directive sdx_optimization_effort_high
+
++ Place & Route Options:
+    * config_export -vivado_impl_strategy:  default
+    * config_export -vivado_phys_opt:       auto
+
++ Reporting Options:
+    * config_export -vivado_report_level:      2
+    * config_export -vivado_max_timing_paths:  10
+
+
+================================================================
+== Place & Route Resource Summary
+================================================================
+LUT:              53042
+FF:               74628
+DSP:              125
+BRAM:             10
+URAM:             33
+SRL:              1544
+
+
+================================================================
+== Place & Route Timing Summary
+================================================================
+* Timing was met
++----------------+-------------+
+| Timing         | Period (ns) |
++----------------+-------------+
+| Target         | 5.000       |
+| Post-Synthesis | 3.280       |
+| Post-Route     | 4.445       |
++----------------+-------------+
+
+
+================================================================
+== Place & Route Resources
+================================================================
++--------------------------------------------------------------------------------------------------+-----+----+-----+------+------+------+--------+------+---------+----------+--------+
+| Name                                                                                             | LUT | FF | DSP | BRAM | URAM | SRL  | Pragma | Impl | Latency | Variable | Source |
++--------------------------------------------------------------------------------------------------+-----+----+-----+------+------+------+--------+------+---------+----------+--------+
+| inst                                                                                             |     |    |     |      |      | 1544 |        |      |         |          |        |
+|   control_s_axi_U                                                                                |     |    |     |      |      |      |        |      |         |          |        |
+|   count_1_U                                                                                      |     |    |     |      |      |      |        |      |         |          |        |
+|   count_2_U                                                                                      |     |    |     |      |      |      |        |      |         |          |        |
+|   count_3_U                                                                                      |     |    |     |      |      |      |        |      |         |          |        |
+|   covariance_U                                                                                   |     |    |     |      |      |      |        |      |         |          |        |
+|   denominator_U                                                                                  |     |    |     |      |      |      |        |      |         |          |        |
+|   gmem0_m_axi_U                                                                                  |     |    |     |      |      | 36   |        |      |         |          |        |
+|   gmem1_m_axi_U                                                                                  |     |    |     |      |      | 35   |        |      |         |          |        |
+|   gmem2_m_axi_U                                                                                  |     |    |     |      |      | 35   |        |      |         |          |        |
+|   gmem3_m_axi_U                                                                                  |     |    |     |      |      | 35   |        |      |         |          |        |
+|   gmem4_m_axi_U                                                                                  |     |    |     |      |      | 143  |        |      |         |          |        |
+|   mean_1_U                                                                                       |     |    |     |      |      |      |        |      |         |          |        |
+|   mean_2_U                                                                                       |     |    |     |      |      |      |        |      |         |          |        |
+|   mean_3_U                                                                                       |     |    |     |      |      |      |        |      |         |          |        |
+|   mean_4_U                                                                                       |     |    |     |      |      |      |        |      |         |          |        |
+|   num_cols_c_U                                                                                   |     |    |     |      |      |      |        |      |         |          |        |
+|   ok_U                                                                                           |     |    |     |      |      |      |        |      |         |          |        |
+|   p_anonymous_namespace_stage_amax_U0                                                            |     |    |     |      |      | 132  |        |      |         |          |        |
+|     (p_anonymous_namespace_stage_amax_U0)                                                        |     |    |     |      |      |      |        |      |         |          |        |
+|     band_max_bits_U                                                                              |     |    |     |      |      |      |        |      |         |          |        |
+|     dcmp_64ns_64ns_1_2_no_dsp_1_U52                                                              |     |    |     |      |      |      |        |      |         |          |        |
+|     ddiv_64ns_64ns_64_59_no_dsp_1_U51                                                            |     |    |     |      |      | 101  |        |      |         |          |        |
+|     grp_p_anonymous_namespace_stage_amax_Pipeline_amax_reduce_fu_160                             |     |    |     |      |      |      |        |      |         |          |        |
+|       (grp_p_anonymous_namespace_stage_amax_Pipeline_amax_reduce_fu_160)                         |     |    |     |      |      |      |        |      |         |          |        |
+|       flow_control_loop_pipe_sequential_init_U                                                   |     |    |     |      |      |      |        |      |         |          |        |
+|     grp_p_anonymous_namespace_stage_amax_Pipeline_amax_rows_amax_bands_fu_149                    |     |    |     |      |      | 31   |        |      |         |          |        |
+|       (grp_p_anonymous_namespace_stage_amax_Pipeline_amax_rows_amax_bands_fu_149)                |     |    |     |      |      | 20   |        |      |         |          |        |
+|       dsub_64ns_64ns_64_9_full_dsp_1_U40                                                         |     |    |     |      |      | 11   |        |      |         |          |        |
+|         (dsub_64ns_64ns_64_9_full_dsp_1_U40)                                                     |     |    |     |      |      |      |        |      |         |          |        |
+|       fcmp_32ns_32ns_1_2_no_dsp_1_U39                                                            |     |    |     |      |      |      |        |      |         |          |        |
+|       flow_control_loop_pipe_sequential_init_U                                                   |     |    |     |      |      |      |        |      |         |          |        |
+|       fpext_32ns_64_2_no_dsp_1_U38                                                               |     |    |     |      |      |      |        |      |         |          |        |
+|         (fpext_32ns_64_2_no_dsp_1_U38)                                                           |     |    |     |      |      |      |        |      |         |          |        |
+|       mul_11ns_31ns_32_1_1_U41                                                                   |     |    |     |      |      |      |        |      |         |          |        |
+|     grp_p_anonymous_namespace_stage_amax_Pipeline_forward_fu_139                                 |     |    |     |      |      |      |        |      |         |          |        |
+|       flow_control_loop_pipe_sequential_init_U                                                   |     |    |     |      |      |      |        |      |         |          |        |
+|     mean_U                                                                                       |     |    |     |      |      |      |        |      |         |          |        |
+|   p_anonymous_namespace_stage_covariance_U0                                                      |     |    |     |      |      | 351  |        |      |         |          |        |
+|     (p_anonymous_namespace_stage_covariance_U0)                                                  |     |    |     |      |      |      |        |      |         |          |        |
+|     accumulator_10_U                                                                             |     |    |     |      |      |      |        |      |         |          |        |
+|     accumulator_11_U                                                                             |     |    |     |      |      |      |        |      |         |          |        |
+|     accumulator_12_U                                                                             |     |    |     |      |      |      |        |      |         |          |        |
+|     accumulator_13_U                                                                             |     |    |     |      |      |      |        |      |         |          |        |
+|     accumulator_14_U                                                                             |     |    |     |      |      |      |        |      |         |          |        |
+|     accumulator_15_U                                                                             |     |    |     |      |      |      |        |      |         |          |        |
+|     accumulator_16_U                                                                             |     |    |     |      |      |      |        |      |         |          |        |
+|     accumulator_17_U                                                                             |     |    |     |      |      |      |        |      |         |          |        |
+|     accumulator_18_U                                                                             |     |    |     |      |      |      |        |      |         |          |        |
+|     accumulator_19_U                                                                             |     |    |     |      |      |      |        |      |         |          |        |
+|     accumulator_1_U                                                                              |     |    |     |      |      |      |        |      |         |          |        |
+|     accumulator_20_U                                                                             |     |    |     |      |      |      |        |      |         |          |        |
+|     accumulator_21_U                                                                             |     |    |     |      |      |      |        |      |         |          |        |
+|     accumulator_22_U                                                                             |     |    |     |      |      |      |        |      |         |          |        |
+|     accumulator_23_U                                                                             |     |    |     |      |      |      |        |      |         |          |        |
+|     accumulator_24_U                                                                             |     |    |     |      |      |      |        |      |         |          |        |
+|     accumulator_25_U                                                                             |     |    |     |      |      |      |        |      |         |          |        |
+|     accumulator_26_U                                                                             |     |    |     |      |      |      |        |      |         |          |        |
+|     accumulator_27_U                                                                             |     |    |     |      |      |      |        |      |         |          |        |
+|     accumulator_28_U                                                                             |     |    |     |      |      |      |        |      |         |          |        |
+|     accumulator_29_U                                                                             |     |    |     |      |      |      |        |      |         |          |        |
+|     accumulator_2_U                                                                              |     |    |     |      |      |      |        |      |         |          |        |
+|     accumulator_30_U                                                                             |     |    |     |      |      |      |        |      |         |          |        |
+|     accumulator_31_U                                                                             |     |    |     |      |      |      |        |      |         |          |        |
+|     accumulator_3_U                                                                              |     |    |     |      |      |      |        |      |         |          |        |
+|     accumulator_4_U                                                                              |     |    |     |      |      |      |        |      |         |          |        |
+|     accumulator_5_U                                                                              |     |    |     |      |      |      |        |      |         |          |        |
+|     accumulator_6_U                                                                              |     |    |     |      |      |      |        |      |         |          |        |
+|     accumulator_7_U                                                                              |     |    |     |      |      |      |        |      |         |          |        |
+|     accumulator_8_U                                                                              |     |    |     |      |      |      |        |      |         |          |        |
+|     accumulator_9_U                                                                              |     |    |     |      |      |      |        |      |         |          |        |
+|     accumulator_U                                                                                |     |    |     |      |      |      |        |      |         |          |        |
+|     dmul_64ns_64ns_64_10_max_dsp_1_U285                                                          |     |    |     |      |      | 31   |        |      |         |          |        |
+|       (dmul_64ns_64ns_64_10_max_dsp_1_U285)                                                      |     |    |     |      |      |      |        |      |         |          |        |
+|     grp_p_anonymous_namespace_stage_covariance_Pipeline_covariance_update_fu_587                 |     |    |     |      |      | 33   |        |      |         |          |        |
+|       (grp_p_anonymous_namespace_stage_covariance_Pipeline_covariance_update_fu_587)             |     |    |     |      |      | 33   |        |      |         |          |        |
+|       flow_control_loop_pipe_sequential_init_U                                                   |     |    |     |      |      |      |        |      |         |          |        |
+|       mac_muladd_16s_16s_48s_48_4_1_U146                                                         |     |    |     |      |      |      |        |      |         |          |        |
+|       mac_muladd_16s_16s_48s_48_4_1_U147                                                         |     |    |     |      |      |      |        |      |         |          |        |
+|       mac_muladd_16s_16s_48s_48_4_1_U148                                                         |     |    |     |      |      |      |        |      |         |          |        |
+|       mac_muladd_16s_16s_48s_48_4_1_U149                                                         |     |    |     |      |      |      |        |      |         |          |        |
+|       mac_muladd_16s_16s_48s_48_4_1_U150                                                         |     |    |     |      |      |      |        |      |         |          |        |
+|       mac_muladd_16s_16s_48s_48_4_1_U151                                                         |     |    |     |      |      |      |        |      |         |          |        |
+|       mac_muladd_16s_16s_48s_48_4_1_U152                                                         |     |    |     |      |      |      |        |      |         |          |        |
+|       mac_muladd_16s_16s_48s_48_4_1_U153                                                         |     |    |     |      |      |      |        |      |         |          |        |
+|       mac_muladd_16s_16s_48s_48_4_1_U154                                                         |     |    |     |      |      |      |        |      |         |          |        |
+|       mac_muladd_16s_16s_48s_48_4_1_U155                                                         |     |    |     |      |      |      |        |      |         |          |        |
+|       mac_muladd_16s_16s_48s_48_4_1_U156                                                         |     |    |     |      |      |      |        |      |         |          |        |
+|       mac_muladd_16s_16s_48s_48_4_1_U157                                                         |     |    |     |      |      |      |        |      |         |          |        |
+|       mac_muladd_16s_16s_48s_48_4_1_U158                                                         |     |    |     |      |      |      |        |      |         |          |        |
+|       mac_muladd_16s_16s_48s_48_4_1_U159                                                         |     |    |     |      |      |      |        |      |         |          |        |
+|       mac_muladd_16s_16s_48s_48_4_1_U160                                                         |     |    |     |      |      |      |        |      |         |          |        |
+|       mac_muladd_16s_16s_48s_48_4_1_U161                                                         |     |    |     |      |      |      |        |      |         |          |        |
+|       mac_muladd_16s_16s_48s_48_4_1_U162                                                         |     |    |     |      |      |      |        |      |         |          |        |
+|       mac_muladd_16s_16s_48s_48_4_1_U163                                                         |     |    |     |      |      |      |        |      |         |          |        |
+|       mac_muladd_16s_16s_48s_48_4_1_U164                                                         |     |    |     |      |      |      |        |      |         |          |        |
+|       mac_muladd_16s_16s_48s_48_4_1_U165                                                         |     |    |     |      |      |      |        |      |         |          |        |
+|       mac_muladd_16s_16s_48s_48_4_1_U166                                                         |     |    |     |      |      |      |        |      |         |          |        |
+|       mac_muladd_16s_16s_48s_48_4_1_U167                                                         |     |    |     |      |      |      |        |      |         |          |        |
+|       mac_muladd_16s_16s_48s_48_4_1_U168                                                         |     |    |     |      |      |      |        |      |         |          |        |
+|       mac_muladd_16s_16s_48s_48_4_1_U169                                                         |     |    |     |      |      |      |        |      |         |          |        |
+|       mac_muladd_16s_16s_48s_48_4_1_U170                                                         |     |    |     |      |      |      |        |      |         |          |        |
+|       mac_muladd_16s_16s_48s_48_4_1_U171                                                         |     |    |     |      |      |      |        |      |         |          |        |
+|       mac_muladd_16s_16s_48s_48_4_1_U172                                                         |     |    |     |      |      |      |        |      |         |          |        |
+|       mac_muladd_16s_16s_48s_48_4_1_U173                                                         |     |    |     |      |      |      |        |      |         |          |        |
+|       mac_muladd_16s_16s_48s_48_4_1_U174                                                         |     |    |     |      |      |      |        |      |         |          |        |
+|       mac_muladd_16s_16s_48s_48_4_1_U175                                                         |     |    |     |      |      |      |        |      |         |          |        |
+|       mac_muladd_16s_16s_48s_48_4_1_U176                                                         |     |    |     |      |      |      |        |      |         |          |        |
+|       mac_muladd_16s_16s_48s_48_4_1_U177                                                         |     |    |     |      |      |      |        |      |         |          |        |
+|     grp_p_anonymous_namespace_stage_covariance_Pipeline_emit_covariance_fu_655                   |     |    |     |      |      | 211  |        |      |         |          |        |
+|       (grp_p_anonymous_namespace_stage_covariance_Pipeline_emit_covariance_fu_655)               |     |    |     |      |      | 4    |        |      |         |          |        |
+|       ddiv_64ns_64ns_64_59_no_dsp_1_U244                                                         |     |    |     |      |      | 103  |        |      |         |          |        |
+|         (ddiv_64ns_64ns_64_59_no_dsp_1_U244)                                                     |     |    |     |      |      |      |        |      |         |          |        |
+|       ddiv_64ns_64ns_64_59_no_dsp_1_U245                                                         |     |    |     |      |      | 103  |        |      |         |          |        |
+|         (ddiv_64ns_64ns_64_59_no_dsp_1_U245)                                                     |     |    |     |      |      |      |        |      |         |          |        |
+|       flow_control_loop_pipe_sequential_init_U                                                   |     |    |     |      |      |      |        |      |         |          |        |
+|       sitodp_64s_64_6_no_dsp_1_U246                                                              |     |    |     |      |      | 1    |        |      |         |          |        |
+|         (sitodp_64s_64_6_no_dsp_1_U246)                                                          |     |    |     |      |      |      |        |      |         |          |        |
+|     grp_p_anonymous_namespace_stage_covariance_Pipeline_forward_fu_535                           |     |    |     |      |      |      |        |      |         |          |        |
+|       flow_control_loop_pipe_sequential_init_U                                                   |     |    |     |      |      |      |        |      |         |          |        |
+|     grp_p_anonymous_namespace_stage_covariance_Pipeline_init_accumulator_VITIS_LOOP_235_1_fu_467 |     |    |     |      |      |      |        |      |         |          |        |
+|       flow_control_loop_pipe_sequential_init_U                                                   |     |    |     |      |      |      |        |      |         |          |        |
+|     grp_p_anonymous_namespace_stage_covariance_Pipeline_quantize_row_fu_544                      |     |    |     |      |      | 75   |        |      |         |          |        |
+|       (grp_p_anonymous_namespace_stage_covariance_Pipeline_quantize_row_fu_544)                  |     |    |     |      |      | 51   |        |      |         |          |        |
+|       dcmp_64ns_64ns_1_2_no_dsp_1_U104                                                           |     |    |     |      |      |      |        |      |         |          |        |
+|         (dcmp_64ns_64ns_1_2_no_dsp_1_U104)                                                       |     |    |     |      |      |      |        |      |         |          |        |
+|       dcmp_64ns_64ns_1_2_no_dsp_1_U105                                                           |     |    |     |      |      |      |        |      |         |          |        |
+|       dsub_64ns_64ns_64_9_full_dsp_1_U101                                                        |     |    |     |      |      | 12   |        |      |         |          |        |
+|         (dsub_64ns_64ns_64_9_full_dsp_1_U101)                                                    |     |    |     |      |      |      |        |      |         |          |        |
+|       dsub_64ns_64ns_64_9_full_dsp_1_U102                                                        |     |    |     |      |      | 12   |        |      |         |          |        |
+|         (dsub_64ns_64ns_64_9_full_dsp_1_U102)                                                    |     |    |     |      |      |      |        |      |         |          |        |
+|       fcmp_32ns_32ns_1_2_no_dsp_1_U100                                                           |     |    |     |      |      |      |        |      |         |          |        |
+|       flow_control_loop_pipe_sequential_init_U                                                   |     |    |     |      |      |      |        |      |         |          |        |
+|       fpext_32ns_64_2_no_dsp_1_U99                                                               |     |    |     |      |      |      |        |      |         |          |        |
+|         (fpext_32ns_64_2_no_dsp_1_U99)                                                           |     |    |     |      |      |      |        |      |         |          |        |
+|       mask_table_U                                                                               |     |    |     |      |      |      |        |      |         |          |        |
+|     mean_U                                                                                       |     |    |     |      |      |      |        |      |         |          |        |
+|     quantized_10_U                                                                               |     |    |     |      |      |      |        |      |         |          |        |
+|     quantized_11_U                                                                               |     |    |     |      |      |      |        |      |         |          |        |
+|     quantized_12_U                                                                               |     |    |     |      |      |      |        |      |         |          |        |
+|     quantized_13_U                                                                               |     |    |     |      |      |      |        |      |         |          |        |
+|     quantized_14_U                                                                               |     |    |     |      |      |      |        |      |         |          |        |
+|     quantized_15_U                                                                               |     |    |     |      |      |      |        |      |         |          |        |
+|     quantized_16_U                                                                               |     |    |     |      |      |      |        |      |         |          |        |
+|     quantized_17_U                                                                               |     |    |     |      |      |      |        |      |         |          |        |
+|     quantized_18_U                                                                               |     |    |     |      |      |      |        |      |         |          |        |
+|     quantized_19_U                                                                               |     |    |     |      |      |      |        |      |         |          |        |
+|     quantized_1_U                                                                                |     |    |     |      |      |      |        |      |         |          |        |
+|     quantized_20_U                                                                               |     |    |     |      |      |      |        |      |         |          |        |
+|     quantized_21_U                                                                               |     |    |     |      |      |      |        |      |         |          |        |
+|     quantized_22_U                                                                               |     |    |     |      |      |      |        |      |         |          |        |
+|     quantized_23_U                                                                               |     |    |     |      |      |      |        |      |         |          |        |
+|     quantized_24_U                                                                               |     |    |     |      |      |      |        |      |         |          |        |
+|     quantized_25_U                                                                               |     |    |     |      |      |      |        |      |         |          |        |
+|     quantized_26_U                                                                               |     |    |     |      |      |      |        |      |         |          |        |
+|     quantized_27_U                                                                               |     |    |     |      |      |      |        |      |         |          |        |
+|     quantized_28_U                                                                               |     |    |     |      |      |      |        |      |         |          |        |
+|     quantized_29_U                                                                               |     |    |     |      |      |      |        |      |         |          |        |
+|     quantized_2_U                                                                                |     |    |     |      |      |      |        |      |         |          |        |
+|     quantized_30_U                                                                               |     |    |     |      |      |      |        |      |         |          |        |
+|     quantized_31_U                                                                               |     |    |     |      |      |      |        |      |         |          |        |
+|     quantized_3_U                                                                                |     |    |     |      |      |      |        |      |         |          |        |
+|     quantized_4_U                                                                                |     |    |     |      |      |      |        |      |         |          |        |
+|     quantized_5_U                                                                                |     |    |     |      |      |      |        |      |         |          |        |
+|     quantized_6_U                                                                                |     |    |     |      |      |      |        |      |         |          |        |
+|     quantized_7_U                                                                                |     |    |     |      |      |      |        |      |         |          |        |
+|     quantized_8_U                                                                                |     |    |     |      |      |      |        |      |         |          |        |
+|     quantized_9_U                                                                                |     |    |     |      |      |      |        |      |         |          |        |
+|     quantized_U                                                                                  |     |    |     |      |      |      |        |      |         |          |        |
+|     sitodp_32ns_64_6_no_dsp_1_U286                                                               |     |    |     |      |      | 1    |        |      |         |          |        |
+|   p_anonymous_namespace_stage_mean_U0                                                            |     |    |     |      |      | 147  |        |      |         |          |        |
+|     (p_anonymous_namespace_stage_mean_U0)                                                        |     |    |     |      |      |      |        |      |         |          |        |
+|     grp_p_anonymous_namespace_stage_mean_Pipeline_clear_fu_137                                   |     |    |     |      |      |      |        |      |         |          |        |
+|       flow_control_loop_pipe_sequential_init_U                                                   |     |    |     |      |      |      |        |      |         |          |        |
+|     grp_p_anonymous_namespace_stage_mean_Pipeline_mean_rows_mean_bands_fu_142                    |     |    |     |      |      | 42   |        |      |         |          |        |
+|       (grp_p_anonymous_namespace_stage_mean_Pipeline_mean_rows_mean_bands_fu_142)                |     |    |     |      |      | 30   |        |      |         |          |        |
+|       dadd_64ns_64ns_64_9_full_dsp_1_U7                                                          |     |    |     |      |      | 12   |        |      |         |          |        |
+|         (dadd_64ns_64ns_64_9_full_dsp_1_U7)                                                      |     |    |     |      |      |      |        |      |         |          |        |
+|       fcmp_32ns_32ns_1_2_no_dsp_1_U6                                                             |     |    |     |      |      |      |        |      |         |          |        |
+|       flow_control_loop_pipe_sequential_init_U                                                   |     |    |     |      |      |      |        |      |         |          |        |
+|       fpext_32ns_64_2_no_dsp_1_U5                                                                |     |    |     |      |      |      |        |      |         |          |        |
+|         (fpext_32ns_64_2_no_dsp_1_U5)                                                            |     |    |     |      |      |      |        |      |         |          |        |
+|       mul_11ns_31ns_32_1_1_U8                                                                    |     |    |     |      |      |      |        |      |         |          |        |
+|     grp_p_anonymous_namespace_stage_mean_Pipeline_spectrum_fu_128                                |     |    |     |      |      |      |        |      |         |          |        |
+|       (grp_p_anonymous_namespace_stage_mean_Pipeline_spectrum_fu_128)                            |     |    |     |      |      |      |        |      |         |          |        |
+|       flow_control_loop_pipe_sequential_init_U                                                   |     |    |     |      |      |      |        |      |         |          |        |
+|     grp_p_anonymous_namespace_stage_mean_Pipeline_write_mean_fu_153                              |     |    |     |      |      | 105  |        |      |         |          |        |
+|       (grp_p_anonymous_namespace_stage_mean_Pipeline_write_mean_fu_153)                          |     |    |     |      |      | 2    |        |      |         |          |        |
+|       ddiv_64ns_64ns_64_59_no_dsp_1_U19                                                          |     |    |     |      |      | 103  |        |      |         |          |        |
+|         (ddiv_64ns_64ns_64_59_no_dsp_1_U19)                                                      |     |    |     |      |      |      |        |      |         |          |        |
+|       flow_control_loop_pipe_sequential_init_U                                                   |     |    |     |      |      |      |        |      |         |          |        |
+|     sitodp_32ns_64_6_no_dsp_1_U24                                                                |     |    |     |      |      |      |        |      |         |          |        |
+|     sum_U                                                                                        |     |    |     |      |      |      |        |      |         |          |        |
+|   p_anonymous_namespace_stage_score_U0                                                           |     |    |     |      |      | 248  |        |      |         |          |        |
+|     (p_anonymous_namespace_stage_score_U0)                                                       |     |    |     |      |      |      |        |      |         |          |        |
+|     dadd_64ns_64ns_64_9_full_dsp_1_U480                                                          |     |    |     |      |      | 12   |        |      |         |          |        |
+|       (dadd_64ns_64ns_64_9_full_dsp_1_U480)                                                      |     |    |     |      |      |      |        |      |         |          |        |
+|     dadd_64ns_64ns_64_9_full_dsp_1_U481                                                          |     |    |     |      |      | 12   |        |      |         |          |        |
+|     dadd_64ns_64ns_64_9_full_dsp_1_U482                                                          |     |    |     |      |      | 12   |        |      |         |          |        |
+|     dadd_64ns_64ns_64_9_full_dsp_1_U483                                                          |     |    |     |      |      | 12   |        |      |         |          |        |
+|     dadd_64ns_64ns_64_9_full_dsp_1_U484                                                          |     |    |     |      |      | 12   |        |      |         |          |        |
+|     dadd_64ns_64ns_64_9_full_dsp_1_U485                                                          |     |    |     |      |      | 12   |        |      |         |          |        |
+|     dadd_64ns_64ns_64_9_full_dsp_1_U486                                                          |     |    |     |      |      | 12   |        |      |         |          |        |
+|     dadddsub_64ns_64ns_64_9_full_dsp_1_U479                                                      |     |    |     |      |      | 12   |        |      |         |          |        |
+|       (dadddsub_64ns_64ns_64_9_full_dsp_1_U479)                                                  |     |    |     |      |      |      |        |      |         |          |        |
+|     dcmp_64ns_64ns_1_2_no_dsp_1_U489                                                             |     |    |     |      |      |      |        |      |         |          |        |
+|       (dcmp_64ns_64ns_1_2_no_dsp_1_U489)                                                         |     |    |     |      |      |      |        |      |         |          |        |
+|     dcmp_64ns_64ns_1_2_no_dsp_1_U490                                                             |     |    |     |      |      |      |        |      |         |          |        |
+|     dcmp_64ns_64ns_1_2_no_dsp_1_U491                                                             |     |    |     |      |      |      |        |      |         |          |        |
+|     ddiv_64ns_64ns_64_59_no_dsp_1_U488                                                           |     |    |     |      |      | 103  |        |      |         |          |        |
+|     dmul_64ns_64ns_64_10_max_dsp_1_U487                                                          |     |    |     |      |      | 31   |        |      |         |          |        |
+|       (dmul_64ns_64ns_64_10_max_dsp_1_U487)                                                      |     |    |     |      |      |      |        |      |         |          |        |
+|     grp_p_anonymous_namespace_stage_score_Pipeline_read_mean_fu_322                              |     |    |     |      |      |      |        |      |         |          |        |
+|       flow_control_loop_pipe_sequential_init_U                                                   |     |    |     |      |      |      |        |      |         |          |        |
+|     grp_p_anonymous_namespace_stage_score_Pipeline_read_weights_fu_329                           |     |    |     |      |      |      |        |      |         |          |        |
+|       flow_control_loop_pipe_sequential_init_U                                                   |     |    |     |      |      |      |        |      |         |          |        |
+|     grp_p_anonymous_namespace_stage_score_Pipeline_score_bands_fu_336                            |     |    |     |      |      | 18   |        |      |         |          |        |
+|       (grp_p_anonymous_namespace_stage_score_Pipeline_score_bands_fu_336)                        |     |    |     |      |      | 18   |        |      |         |          |        |
+|       fcmp_32ns_32ns_1_2_no_dsp_1_U453                                                           |     |    |     |      |      |      |        |      |         |          |        |
+|       flow_control_loop_pipe_sequential_init_U                                                   |     |    |     |      |      |      |        |      |         |          |        |
+|       fpext_32ns_64_2_no_dsp_1_U452                                                              |     |    |     |      |      |      |        |      |         |          |        |
+|         (fpext_32ns_64_2_no_dsp_1_U452)                                                          |     |    |     |      |      |      |        |      |         |          |        |
+|     mean_U                                                                                       |     |    |     |      |      |      |        |      |         |          |        |
+|     mul_16ns_32s_32_1_1_U492                                                                     |     |    |     |      |      |      |        |      |         |          |        |
+|     weights_1_U                                                                                  |     |    |     |      |      |      |        |      |         |          |        |
+|   p_anonymous_namespace_stage_solve_U0                                                           |     |    |     |      |      | 378  |        |      |         |          |        |
+|     (p_anonymous_namespace_stage_solve_U0)                                                       |     |    |     |      |      |      |        |      |         |          |        |
+|     dadd_64ns_64ns_64_9_full_dsp_1_U423                                                          |     |    |     |      |      | 12   |        |      |         |          |        |
+|       (dadd_64ns_64ns_64_9_full_dsp_1_U423)                                                      |     |    |     |      |      |      |        |      |         |          |        |
+|     dadd_64ns_64ns_64_9_full_dsp_1_U424                                                          |     |    |     |      |      | 12   |        |      |         |          |        |
+|       (dadd_64ns_64ns_64_9_full_dsp_1_U424)                                                      |     |    |     |      |      |      |        |      |         |          |        |
+|     dadd_64ns_64ns_64_9_full_dsp_1_U425                                                          |     |    |     |      |      | 12   |        |      |         |          |        |
+|       (dadd_64ns_64ns_64_9_full_dsp_1_U425)                                                      |     |    |     |      |      |      |        |      |         |          |        |
+|     dadd_64ns_64ns_64_9_full_dsp_1_U426                                                          |     |    |     |      |      | 12   |        |      |         |          |        |
+|       (dadd_64ns_64ns_64_9_full_dsp_1_U426)                                                      |     |    |     |      |      |      |        |      |         |          |        |
+|     dadd_64ns_64ns_64_9_full_dsp_1_U427                                                          |     |    |     |      |      | 12   |        |      |         |          |        |
+|       (dadd_64ns_64ns_64_9_full_dsp_1_U427)                                                      |     |    |     |      |      |      |        |      |         |          |        |
+|     dadd_64ns_64ns_64_9_full_dsp_1_U428                                                          |     |    |     |      |      | 12   |        |      |         |          |        |
+|       (dadd_64ns_64ns_64_9_full_dsp_1_U428)                                                      |     |    |     |      |      |      |        |      |         |          |        |
+|     dadd_64ns_64ns_64_9_full_dsp_1_U429                                                          |     |    |     |      |      | 12   |        |      |         |          |        |
+|       (dadd_64ns_64ns_64_9_full_dsp_1_U429)                                                      |     |    |     |      |      |      |        |      |         |          |        |
+|     dadddsub_64ns_64ns_64_9_full_dsp_1_U422                                                      |     |    |     |      |      | 12   |        |      |         |          |        |
+|       (dadddsub_64ns_64ns_64_9_full_dsp_1_U422)                                                  |     |    |     |      |      |      |        |      |         |          |        |
+|     dcmp_64ns_64ns_1_2_no_dsp_1_U431                                                             |     |    |     |      |      |      |        |      |         |          |        |
+|     dcmp_64ns_64ns_1_2_no_dsp_1_U432                                                             |     |    |     |      |      |      |        |      |         |          |        |
+|       (dcmp_64ns_64ns_1_2_no_dsp_1_U432)                                                         |     |    |     |      |      |      |        |      |         |          |        |
+|     dcmp_64ns_64ns_1_2_no_dsp_1_U433                                                             |     |    |     |      |      |      |        |      |         |          |        |
+|     dcmp_64ns_64ns_1_2_no_dsp_1_U434                                                             |     |    |     |      |      |      |        |      |         |          |        |
+|     dmul_64ns_64ns_64_10_max_dsp_1_U430                                                          |     |    |     |      |      | 31   |        |      |         |          |        |
+|       (dmul_64ns_64ns_64_10_max_dsp_1_U430)                                                      |     |    |     |      |      |      |        |      |         |          |        |
+|     factor_U                                                                                     |     |    |     |      |      |      |        |      |         |          |        |
+|     grp_p_anonymous_namespace_stage_solve_Outline_cholesky_pivots_fu_532                         |     |    |     |      |      | 214  |        |      |         |          |        |
+|       (grp_p_anonymous_namespace_stage_solve_Outline_cholesky_pivots_fu_532)                     |     |    |     |      |      |      |        |      |         |          |        |
+|       column_i_U                                                                                 |     |    |     |      |      |      |        |      |         |          |        |
+|       column_k_U                                                                                 |     |    |     |      |      |      |        |      |         |          |        |
+|       ddiv_64ns_64ns_64_59_no_dsp_1_U330                                                         |     |    |     |      |      | 103  |        |      |         |          |        |
+|       dsqrt_64ns_64ns_64_57_no_dsp_1_U335                                                        |     |    |     |      |      | 76   |        |      |         |          |        |
+|       grp_p_anonymous_namespace_stage_solve_Pipeline_scale_column_fu_176                         |     |    |     |      |      | 16   |        |      |         |          |        |
+|         (grp_p_anonymous_namespace_stage_solve_Pipeline_scale_column_fu_176)                     |     |    |     |      |      | 16   |        |      |         |          |        |
+|         flow_control_loop_pipe_sequential_init_U                                                 |     |    |     |      |      |      |        |      |         |          |        |
+|         mul_7ns_6ns_12_1_1_U311                                                                  |     |    |     |      |      |      |        |      |         |          |        |
+|       grp_p_anonymous_namespace_stage_solve_Pipeline_trailing_update_fu_188                      |     |    |     |      |      | 19   |        |      |         |          |        |
+|         (grp_p_anonymous_namespace_stage_solve_Pipeline_trailing_update_fu_188)                  |     |    |     |      |      | 19   |        |      |         |          |        |
+|         flow_control_loop_pipe_sequential_init_U                                                 |     |    |     |      |      |      |        |      |         |          |        |
+|         mul_32s_32s_32_1_1_U322                                                                  |     |    |     |      |      |      |        |      |         |          |        |
+|       mul_6ns_6ns_12_1_1_U336                                                                    |     |    |     |      |      |      |        |      |         |          |        |
+|       mul_6ns_6ns_12_1_1_U337                                                                    |     |    |     |      |      |      |        |      |         |          |        |
+|     grp_p_anonymous_namespace_stage_solve_Pipeline_back_dot_fu_568                               |     |    |     |      |      | 10   |        |      |         |          |        |
+|       (grp_p_anonymous_namespace_stage_solve_Pipeline_back_dot_fu_568)                           |     |    |     |      |      | 10   |        |      |         |          |        |
+|       flow_control_loop_pipe_sequential_init_U                                                   |     |    |     |      |      |      |        |      |         |          |        |
+|       mul_7ns_7ns_12_1_1_U376                                                                    |     |    |     |      |      |      |        |      |         |          |        |
+|     grp_p_anonymous_namespace_stage_solve_Pipeline_denominator_dot_fu_593                        |     |    |     |      |      | 10   |        |      |         |          |        |
+|       (grp_p_anonymous_namespace_stage_solve_Pipeline_denominator_dot_fu_593)                    |     |    |     |      |      | 10   |        |      |         |          |        |
+|       flow_control_loop_pipe_sequential_init_U                                                   |     |    |     |      |      |      |        |      |         |          |        |
+|     grp_p_anonymous_namespace_stage_solve_Pipeline_forward_dot_fu_543                            |     |    |     |      |      | 10   |        |      |         |          |        |
+|       (grp_p_anonymous_namespace_stage_solve_Pipeline_forward_dot_fu_543)                        |     |    |     |      |      | 10   |        |      |         |          |        |
+|       flow_control_loop_pipe_sequential_init_U                                                   |     |    |     |      |      |      |        |      |         |          |        |
+|     grp_p_anonymous_namespace_stage_solve_Pipeline_forward_fu_515                                |     |    |     |      |      | 7    |        |      |         |          |        |
+|       (grp_p_anonymous_namespace_stage_solve_Pipeline_forward_fu_515)                            |     |    |     |      |      | 7    |        |      |         |          |        |
+|       flow_control_loop_pipe_sequential_init_U                                                   |     |    |     |      |      |      |        |      |         |          |        |
+|     grp_p_anonymous_namespace_stage_solve_Pipeline_read_covariance_fu_525                        |     |    |     |      |      |      |        |      |         |          |        |
+|       flow_control_loop_pipe_sequential_init_U                                                   |     |    |     |      |      |      |        |      |         |          |        |
+|     grp_p_anonymous_namespace_stage_solve_Pipeline_read_spectrum_fu_507                          |     |    |     |      |      |      |        |      |         |          |        |
+|       flow_control_loop_pipe_sequential_init_U                                                   |     |    |     |      |      |      |        |      |         |          |        |
+|     grp_p_anonymous_namespace_stage_solve_Pipeline_write_weights_fu_615                          |     |    |     |      |      |      |        |      |         |          |        |
+|       flow_control_loop_pipe_sequential_init_U                                                   |     |    |     |      |      |      |        |      |         |          |        |
+|     inverse_diagonal_U                                                                           |     |    |     |      |      |      |        |      |         |          |        |
+|     mul_6ns_6ns_12_1_1_U435                                                                      |     |    |     |      |      |      |        |      |         |          |        |
+|     solution_U                                                                                   |     |    |     |      |      |      |        |      |         |          |        |
+|     spectrum_1_U                                                                                 |     |    |     |      |      |      |        |      |         |          |        |
+|     target_U                                                                                     |     |    |     |      |      |      |        |      |         |          |        |
+|   scale_2_U                                                                                      |     |    |     |      |      |      |        |      |         |          |        |
+|   spectrum_U                                                                                     |     |    |     |      |      |      |        |      |         |          |        |
+|   start_for_p_anonymous_namespace_stage_solve_U0_U                                               |     |    |     |      |      |      |        |      |         |          |        |
+|   weights_U                                                                                      |     |    |     |      |      |      |        |      |         |          |        |
++--------------------------------------------------------------------------------------------------+-----+----+-----+------+------+------+--------+------+---------+----------+--------+
+
+
+================================================================
+== Place & Route Fail Fast
+================================================================
++-----------------------------------------------------------+-----------+--------+--------+
+| Criteria                                                  | Guideline | Actual | Status |
++-----------------------------------------------------------+-----------+--------+--------+
+| LUT                                                       | 70%       | 23.02% | OK     |
+| FD                                                        | 50%       | 16.20% | OK     |
+| LUTRAM+SRL                                                | 25%       | 3.77%  | OK     |
+| CARRY8                                                    | 25%       | 12.96% | OK     |
+| MUXF7                                                     | 15%       | 1.29%  | OK     |
+| DSP                                                       | 80%       | 7.23%  | OK     |
+| RAMB/FIFO                                                 | 80%       | 1.60%  | OK     |
+| URAM                                                      | 80%       | 34.38% | OK     |
+| DSP+RAMB+URAM (Avg)                                       | 70%       | 14.40% | OK     |
+| BUFGCE* + BUFGCTRL                                        | 24        | 0      | OK     |
+| DONT_TOUCH (cells/nets)                                   | 0         | 10     | REVIEW |
+| MARK_DEBUG (nets)                                         | 0         | 0      | OK     |
+| Control Sets                                              | 4320      | 600    | OK     |
+| Average Fanout for modules > 100k cells                   | 4         | 1.73   | OK     |
+| Max Average Fanout for modules > 100k cells               | 4         | 1.73   | OK     |
+| Non-FD high fanout nets > 10k loads                       | 0         | 0      | OK     |
++-----------------------------------------------------------+-----------+--------+--------+
+| TIMING-6 (No common primary clock between related clocks) | 0         | 0      | OK     |
+| TIMING-7 (No common node between related clocks)          | 0         | 0      | OK     |
+| TIMING-8 (No common period between related clocks)        | 0         | 0      | OK     |
+| TIMING-14 (LUT on the clock tree)                         | 0         | 0      | OK     |
+| TIMING-35 (No common node in paths with the same clock)   | 0         | 0      | OK     |
++-----------------------------------------------------------+-----------+--------+--------+
+| Number of paths above max LUT budgeting (0.300ns)         | 0         | 0      | OK     |
+| Number of paths above max Net budgeting (0.208ns)         | 0         | 0      | OK     |
++-----------------------------------------------------------+-----------+--------+--------+
+
+
+================================================================
+== Place & Route Timing Paths
+================================================================
+* Timing was met
++-------+---------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+-------------------------------------------------------------------------+--------------+------------+---------------------+---------------------+---------------------+
+| Path  |               SLACK | STARTPOINT PIN                                                                                                                                                                                                                         | ENDPOINT PIN                                                            | LOGIC LEVELS | MAX FANOUT |      DATAPATH DELAY |      DATAPATH LOGIC |        DATAPATH NET |
+|       |                     |                                                                                                                                                                                                                                        |                                                                         |              |            |                     |               DELAY |               DELAY |
++-------+---------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+-------------------------------------------------------------------------+--------------+------------+---------------------+---------------------+---------------------+
+| Path1 | 0.55504268407821655 | p_anonymous_namespace_stage_solve_U0/grp_p_anonymous_namespace_stage_solve_Outline_cholesky_pivots_fu_532/grp_p_anonymous_namespace_stage_solve_Pipeline_scale_column_fu_176/mul_7ns_6ns_12_1_1_U311/tmp_product/DSP_A_B_DATA_INST/CLK | p_anonymous_namespace_stage_solve_U0/factor_U/ram_reg_uram_0/ADDR_A[7]  |            8 |          2 | 3.92060208320617676 | 1.90999996662139893 | 2.01060199737548828 |
+| Path2 | 0.55675286054611206 | p_anonymous_namespace_stage_solve_U0/grp_p_anonymous_namespace_stage_solve_Outline_cholesky_pivots_fu_532/grp_p_anonymous_namespace_stage_solve_Pipeline_scale_column_fu_176/mul_7ns_6ns_12_1_1_U311/tmp_product/DSP_A_B_DATA_INST/CLK | p_anonymous_namespace_stage_solve_U0/factor_U/ram_reg_uram_0/ADDR_A[5]  |            8 |          2 | 3.94089150428771973 | 1.91700005531311035 | 2.02389121055603027 |
+| Path3 | 0.58946758508682251 | p_anonymous_namespace_stage_solve_U0/grp_p_anonymous_namespace_stage_solve_Outline_cholesky_pivots_fu_532/grp_p_anonymous_namespace_stage_solve_Pipeline_scale_column_fu_176/mul_7ns_6ns_12_1_1_U311/tmp_product/DSP_A_B_DATA_INST/CLK | p_anonymous_namespace_stage_solve_U0/factor_U/ram_reg_uram_0/ADDR_A[6]  |            8 |          2 | 3.89317679405212402 | 1.88899981975555420 | 2.00417637825012207 |
+| Path4 | 0.63775652647018433 | p_anonymous_namespace_stage_solve_U0/grp_p_anonymous_namespace_stage_solve_Outline_cholesky_pivots_fu_532/grp_p_anonymous_namespace_stage_solve_Pipeline_scale_column_fu_176/mul_7ns_6ns_12_1_1_U311/tmp_product/DSP_A_B_DATA_INST/CLK | p_anonymous_namespace_stage_solve_U0/factor_U/ram_reg_uram_0/ADDR_A[10] |            9 |          2 | 3.88988804817199707 | 1.89900004863739014 | 1.99088788032531738 |
+| Path5 | 0.64796257019042969 | p_anonymous_namespace_stage_solve_U0/grp_p_anonymous_namespace_stage_solve_Outline_cholesky_pivots_fu_532/grp_p_anonymous_namespace_stage_solve_Pipeline_scale_column_fu_176/mul_7ns_6ns_12_1_1_U311/tmp_product/DSP_A_B_DATA_INST/CLK | p_anonymous_namespace_stage_solve_U0/factor_U/ram_reg_uram_0/ADDR_A[4]  |            8 |          2 | 3.81668210029602051 | 1.95999991893768311 | 1.85668206214904785 |
++-------+---------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+-------------------------------------------------------------------------+--------------+------------+---------------------+---------------------+---------------------+
+
+    +----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+------------------------+
+    | Path1 Cells                                                                                                                                                                                                                                              | Primitive Type         |
+    +----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+------------------------+
+    | p_anonymous_namespace_stage_solve_U0/grp_p_anonymous_namespace_stage_solve_Outline_cholesky_pivots_fu_532/grp_p_anonymous_namespace_stage_solve_Pipeline_scale_column_fu_176/mul_7ns_6ns_12_1_1_U311/tmp_product/DSP_A_B_DATA_INST                       | ARITHMETIC.DSP.DSP48E2 |
+    | p_anonymous_namespace_stage_solve_U0/grp_p_anonymous_namespace_stage_solve_Outline_cholesky_pivots_fu_532/grp_p_anonymous_namespace_stage_solve_Pipeline_scale_column_fu_176/mul_7ns_6ns_12_1_1_U311/tmp_product/DSP_PREADD_DATA_INST                    | ARITHMETIC.DSP.DSP48E2 |
+    | p_anonymous_namespace_stage_solve_U0/grp_p_anonymous_namespace_stage_solve_Outline_cholesky_pivots_fu_532/grp_p_anonymous_namespace_stage_solve_Pipeline_scale_column_fu_176/mul_7ns_6ns_12_1_1_U311/tmp_product/DSP_MULTIPLIER_INST                     | ARITHMETIC.DSP.DSP48E2 |
+    | p_anonymous_namespace_stage_solve_U0/grp_p_anonymous_namespace_stage_solve_Outline_cholesky_pivots_fu_532/grp_p_anonymous_namespace_stage_solve_Pipeline_scale_column_fu_176/mul_7ns_6ns_12_1_1_U311/tmp_product/DSP_M_DATA_INST                         | ARITHMETIC.DSP.DSP48E2 |
+    | p_anonymous_namespace_stage_solve_U0/grp_p_anonymous_namespace_stage_solve_Outline_cholesky_pivots_fu_532/grp_p_anonymous_namespace_stage_solve_Pipeline_scale_column_fu_176/mul_7ns_6ns_12_1_1_U311/tmp_product/DSP_ALU_INST                            | ARITHMETIC.DSP.DSP48E2 |
+    | p_anonymous_namespace_stage_solve_U0/grp_p_anonymous_namespace_stage_solve_Outline_cholesky_pivots_fu_532/grp_p_anonymous_namespace_stage_solve_Pipeline_scale_column_fu_176/mul_7ns_6ns_12_1_1_U311/tmp_product/DSP_OUTPUT_INST                         | ARITHMETIC.DSP.DSP48E2 |
+    | p_anonymous_namespace_stage_solve_U0/grp_p_anonymous_namespace_stage_solve_Outline_cholesky_pivots_fu_532/grp_p_anonymous_namespace_stage_solve_Pipeline_scale_column_fu_176/mul_7ns_6ns_12_1_1_U311/factor_addr_reg_267_pp0_iter11_reg_reg[7]_srl11_i_1 | CLB.CARRY.CARRY8       |
+    | p_anonymous_namespace_stage_solve_U0/grp_p_anonymous_namespace_stage_solve_Outline_cholesky_pivots_fu_532/mul_6ns_6ns_12_1_1_U336/ram_reg_uram_0_i_99                                                                                                    | CLB.LUT.LUT6           |
+    | p_anonymous_namespace_stage_solve_U0/grp_p_anonymous_namespace_stage_solve_Pipeline_forward_dot_fu_543/flow_control_loop_pipe_sequential_init_U/ram_reg_uram_0_i_6__31                                                                                   | CLB.LUT.LUT5           |
+    | p_anonymous_namespace_stage_solve_U0/factor_U/ram_reg_uram_0                                                                                                                                                                                             | BLOCKRAM.URAM.URAM288  |
+    +----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+------------------------+
+
+    +----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+------------------------+
+    | Path2 Cells                                                                                                                                                                                                                                              | Primitive Type         |
+    +----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+------------------------+
+    | p_anonymous_namespace_stage_solve_U0/grp_p_anonymous_namespace_stage_solve_Outline_cholesky_pivots_fu_532/grp_p_anonymous_namespace_stage_solve_Pipeline_scale_column_fu_176/mul_7ns_6ns_12_1_1_U311/tmp_product/DSP_A_B_DATA_INST                       | ARITHMETIC.DSP.DSP48E2 |
+    | p_anonymous_namespace_stage_solve_U0/grp_p_anonymous_namespace_stage_solve_Outline_cholesky_pivots_fu_532/grp_p_anonymous_namespace_stage_solve_Pipeline_scale_column_fu_176/mul_7ns_6ns_12_1_1_U311/tmp_product/DSP_PREADD_DATA_INST                    | ARITHMETIC.DSP.DSP48E2 |
+    | p_anonymous_namespace_stage_solve_U0/grp_p_anonymous_namespace_stage_solve_Outline_cholesky_pivots_fu_532/grp_p_anonymous_namespace_stage_solve_Pipeline_scale_column_fu_176/mul_7ns_6ns_12_1_1_U311/tmp_product/DSP_MULTIPLIER_INST                     | ARITHMETIC.DSP.DSP48E2 |
+    | p_anonymous_namespace_stage_solve_U0/grp_p_anonymous_namespace_stage_solve_Outline_cholesky_pivots_fu_532/grp_p_anonymous_namespace_stage_solve_Pipeline_scale_column_fu_176/mul_7ns_6ns_12_1_1_U311/tmp_product/DSP_M_DATA_INST                         | ARITHMETIC.DSP.DSP48E2 |
+    | p_anonymous_namespace_stage_solve_U0/grp_p_anonymous_namespace_stage_solve_Outline_cholesky_pivots_fu_532/grp_p_anonymous_namespace_stage_solve_Pipeline_scale_column_fu_176/mul_7ns_6ns_12_1_1_U311/tmp_product/DSP_ALU_INST                            | ARITHMETIC.DSP.DSP48E2 |
+    | p_anonymous_namespace_stage_solve_U0/grp_p_anonymous_namespace_stage_solve_Outline_cholesky_pivots_fu_532/grp_p_anonymous_namespace_stage_solve_Pipeline_scale_column_fu_176/mul_7ns_6ns_12_1_1_U311/tmp_product/DSP_OUTPUT_INST                         | ARITHMETIC.DSP.DSP48E2 |
+    | p_anonymous_namespace_stage_solve_U0/grp_p_anonymous_namespace_stage_solve_Outline_cholesky_pivots_fu_532/grp_p_anonymous_namespace_stage_solve_Pipeline_scale_column_fu_176/mul_7ns_6ns_12_1_1_U311/factor_addr_reg_267_pp0_iter11_reg_reg[7]_srl11_i_1 | CLB.CARRY.CARRY8       |
+    | p_anonymous_namespace_stage_solve_U0/grp_p_anonymous_namespace_stage_solve_Outline_cholesky_pivots_fu_532/mul_6ns_6ns_12_1_1_U336/ram_reg_uram_0_i_101                                                                                                   | CLB.LUT.LUT6           |
+    | p_anonymous_namespace_stage_solve_U0/grp_p_anonymous_namespace_stage_solve_Pipeline_forward_dot_fu_543/flow_control_loop_pipe_sequential_init_U/ram_reg_uram_0_i_8__30                                                                                   | CLB.LUT.LUT5           |
+    | p_anonymous_namespace_stage_solve_U0/factor_U/ram_reg_uram_0                                                                                                                                                                                             | BLOCKRAM.URAM.URAM288  |
+    +----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+------------------------+
+
+    +----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+------------------------+
+    | Path3 Cells                                                                                                                                                                                                                                              | Primitive Type         |
+    +----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+------------------------+
+    | p_anonymous_namespace_stage_solve_U0/grp_p_anonymous_namespace_stage_solve_Outline_cholesky_pivots_fu_532/grp_p_anonymous_namespace_stage_solve_Pipeline_scale_column_fu_176/mul_7ns_6ns_12_1_1_U311/tmp_product/DSP_A_B_DATA_INST                       | ARITHMETIC.DSP.DSP48E2 |
+    | p_anonymous_namespace_stage_solve_U0/grp_p_anonymous_namespace_stage_solve_Outline_cholesky_pivots_fu_532/grp_p_anonymous_namespace_stage_solve_Pipeline_scale_column_fu_176/mul_7ns_6ns_12_1_1_U311/tmp_product/DSP_PREADD_DATA_INST                    | ARITHMETIC.DSP.DSP48E2 |
+    | p_anonymous_namespace_stage_solve_U0/grp_p_anonymous_namespace_stage_solve_Outline_cholesky_pivots_fu_532/grp_p_anonymous_namespace_stage_solve_Pipeline_scale_column_fu_176/mul_7ns_6ns_12_1_1_U311/tmp_product/DSP_MULTIPLIER_INST                     | ARITHMETIC.DSP.DSP48E2 |
+    | p_anonymous_namespace_stage_solve_U0/grp_p_anonymous_namespace_stage_solve_Outline_cholesky_pivots_fu_532/grp_p_anonymous_namespace_stage_solve_Pipeline_scale_column_fu_176/mul_7ns_6ns_12_1_1_U311/tmp_product/DSP_M_DATA_INST                         | ARITHMETIC.DSP.DSP48E2 |
+    | p_anonymous_namespace_stage_solve_U0/grp_p_anonymous_namespace_stage_solve_Outline_cholesky_pivots_fu_532/grp_p_anonymous_namespace_stage_solve_Pipeline_scale_column_fu_176/mul_7ns_6ns_12_1_1_U311/tmp_product/DSP_ALU_INST                            | ARITHMETIC.DSP.DSP48E2 |
+    | p_anonymous_namespace_stage_solve_U0/grp_p_anonymous_namespace_stage_solve_Outline_cholesky_pivots_fu_532/grp_p_anonymous_namespace_stage_solve_Pipeline_scale_column_fu_176/mul_7ns_6ns_12_1_1_U311/tmp_product/DSP_OUTPUT_INST                         | ARITHMETIC.DSP.DSP48E2 |
+    | p_anonymous_namespace_stage_solve_U0/grp_p_anonymous_namespace_stage_solve_Outline_cholesky_pivots_fu_532/grp_p_anonymous_namespace_stage_solve_Pipeline_scale_column_fu_176/mul_7ns_6ns_12_1_1_U311/factor_addr_reg_267_pp0_iter11_reg_reg[7]_srl11_i_1 | CLB.CARRY.CARRY8       |
+    | p_anonymous_namespace_stage_solve_U0/grp_p_anonymous_namespace_stage_solve_Outline_cholesky_pivots_fu_532/mul_6ns_6ns_12_1_1_U336/ram_reg_uram_0_i_100                                                                                                   | CLB.LUT.LUT6           |
+    | p_anonymous_namespace_stage_solve_U0/grp_p_anonymous_namespace_stage_solve_Pipeline_forward_dot_fu_543/flow_control_loop_pipe_sequential_init_U/ram_reg_uram_0_i_7__30                                                                                   | CLB.LUT.LUT5           |
+    | p_anonymous_namespace_stage_solve_U0/factor_U/ram_reg_uram_0                                                                                                                                                                                             | BLOCKRAM.URAM.URAM288  |
+    +----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+------------------------+
+
+    +-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+------------------------+
+    | Path4 Cells                                                                                                                                                                                                                                               | Primitive Type         |
+    +-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+------------------------+
+    | p_anonymous_namespace_stage_solve_U0/grp_p_anonymous_namespace_stage_solve_Outline_cholesky_pivots_fu_532/grp_p_anonymous_namespace_stage_solve_Pipeline_scale_column_fu_176/mul_7ns_6ns_12_1_1_U311/tmp_product/DSP_A_B_DATA_INST                        | ARITHMETIC.DSP.DSP48E2 |
+    | p_anonymous_namespace_stage_solve_U0/grp_p_anonymous_namespace_stage_solve_Outline_cholesky_pivots_fu_532/grp_p_anonymous_namespace_stage_solve_Pipeline_scale_column_fu_176/mul_7ns_6ns_12_1_1_U311/tmp_product/DSP_PREADD_DATA_INST                     | ARITHMETIC.DSP.DSP48E2 |
+    | p_anonymous_namespace_stage_solve_U0/grp_p_anonymous_namespace_stage_solve_Outline_cholesky_pivots_fu_532/grp_p_anonymous_namespace_stage_solve_Pipeline_scale_column_fu_176/mul_7ns_6ns_12_1_1_U311/tmp_product/DSP_MULTIPLIER_INST                      | ARITHMETIC.DSP.DSP48E2 |
+    | p_anonymous_namespace_stage_solve_U0/grp_p_anonymous_namespace_stage_solve_Outline_cholesky_pivots_fu_532/grp_p_anonymous_namespace_stage_solve_Pipeline_scale_column_fu_176/mul_7ns_6ns_12_1_1_U311/tmp_product/DSP_M_DATA_INST                          | ARITHMETIC.DSP.DSP48E2 |
+    | p_anonymous_namespace_stage_solve_U0/grp_p_anonymous_namespace_stage_solve_Outline_cholesky_pivots_fu_532/grp_p_anonymous_namespace_stage_solve_Pipeline_scale_column_fu_176/mul_7ns_6ns_12_1_1_U311/tmp_product/DSP_ALU_INST                             | ARITHMETIC.DSP.DSP48E2 |
+    | p_anonymous_namespace_stage_solve_U0/grp_p_anonymous_namespace_stage_solve_Outline_cholesky_pivots_fu_532/grp_p_anonymous_namespace_stage_solve_Pipeline_scale_column_fu_176/mul_7ns_6ns_12_1_1_U311/tmp_product/DSP_OUTPUT_INST                          | ARITHMETIC.DSP.DSP48E2 |
+    | p_anonymous_namespace_stage_solve_U0/grp_p_anonymous_namespace_stage_solve_Outline_cholesky_pivots_fu_532/grp_p_anonymous_namespace_stage_solve_Pipeline_scale_column_fu_176/mul_7ns_6ns_12_1_1_U311/factor_addr_reg_267_pp0_iter11_reg_reg[7]_srl11_i_1  | CLB.CARRY.CARRY8       |
+    | p_anonymous_namespace_stage_solve_U0/grp_p_anonymous_namespace_stage_solve_Outline_cholesky_pivots_fu_532/grp_p_anonymous_namespace_stage_solve_Pipeline_scale_column_fu_176/mul_7ns_6ns_12_1_1_U311/factor_addr_reg_267_pp0_iter11_reg_reg[10]_srl11_i_1 | CLB.CARRY.CARRY8       |
+    | p_anonymous_namespace_stage_solve_U0/grp_p_anonymous_namespace_stage_solve_Outline_cholesky_pivots_fu_532/mul_6ns_6ns_12_1_1_U336/ram_reg_uram_0_i_94                                                                                                     | CLB.LUT.LUT6           |
+    | p_anonymous_namespace_stage_solve_U0/grp_p_anonymous_namespace_stage_solve_Pipeline_back_dot_fu_568/mul_7ns_7ns_12_1_1_U376/ram_reg_uram_0_i_3__31                                                                                                        | CLB.LUT.LUT5           |
+    | p_anonymous_namespace_stage_solve_U0/factor_U/ram_reg_uram_0                                                                                                                                                                                              | BLOCKRAM.URAM.URAM288  |
+    +-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+------------------------+
+
+    +----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+------------------------+
+    | Path5 Cells                                                                                                                                                                                                                                              | Primitive Type         |
+    +----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+------------------------+
+    | p_anonymous_namespace_stage_solve_U0/grp_p_anonymous_namespace_stage_solve_Outline_cholesky_pivots_fu_532/grp_p_anonymous_namespace_stage_solve_Pipeline_scale_column_fu_176/mul_7ns_6ns_12_1_1_U311/tmp_product/DSP_A_B_DATA_INST                       | ARITHMETIC.DSP.DSP48E2 |
+    | p_anonymous_namespace_stage_solve_U0/grp_p_anonymous_namespace_stage_solve_Outline_cholesky_pivots_fu_532/grp_p_anonymous_namespace_stage_solve_Pipeline_scale_column_fu_176/mul_7ns_6ns_12_1_1_U311/tmp_product/DSP_PREADD_DATA_INST                    | ARITHMETIC.DSP.DSP48E2 |
+    | p_anonymous_namespace_stage_solve_U0/grp_p_anonymous_namespace_stage_solve_Outline_cholesky_pivots_fu_532/grp_p_anonymous_namespace_stage_solve_Pipeline_scale_column_fu_176/mul_7ns_6ns_12_1_1_U311/tmp_product/DSP_MULTIPLIER_INST                     | ARITHMETIC.DSP.DSP48E2 |
+    | p_anonymous_namespace_stage_solve_U0/grp_p_anonymous_namespace_stage_solve_Outline_cholesky_pivots_fu_532/grp_p_anonymous_namespace_stage_solve_Pipeline_scale_column_fu_176/mul_7ns_6ns_12_1_1_U311/tmp_product/DSP_M_DATA_INST                         | ARITHMETIC.DSP.DSP48E2 |
+    | p_anonymous_namespace_stage_solve_U0/grp_p_anonymous_namespace_stage_solve_Outline_cholesky_pivots_fu_532/grp_p_anonymous_namespace_stage_solve_Pipeline_scale_column_fu_176/mul_7ns_6ns_12_1_1_U311/tmp_product/DSP_ALU_INST                            | ARITHMETIC.DSP.DSP48E2 |
+    | p_anonymous_namespace_stage_solve_U0/grp_p_anonymous_namespace_stage_solve_Outline_cholesky_pivots_fu_532/grp_p_anonymous_namespace_stage_solve_Pipeline_scale_column_fu_176/mul_7ns_6ns_12_1_1_U311/tmp_product/DSP_OUTPUT_INST                         | ARITHMETIC.DSP.DSP48E2 |
+    | p_anonymous_namespace_stage_solve_U0/grp_p_anonymous_namespace_stage_solve_Outline_cholesky_pivots_fu_532/grp_p_anonymous_namespace_stage_solve_Pipeline_scale_column_fu_176/mul_7ns_6ns_12_1_1_U311/factor_addr_reg_267_pp0_iter11_reg_reg[7]_srl11_i_1 | CLB.CARRY.CARRY8       |
+    | p_anonymous_namespace_stage_solve_U0/grp_p_anonymous_namespace_stage_solve_Outline_cholesky_pivots_fu_532/mul_6ns_6ns_12_1_1_U336/ram_reg_uram_0_i_102                                                                                                   | CLB.LUT.LUT6           |
+    | p_anonymous_namespace_stage_solve_U0/grp_p_anonymous_namespace_stage_solve_Pipeline_forward_dot_fu_543/flow_control_loop_pipe_sequential_init_U/ram_reg_uram_0_i_9__31                                                                                   | CLB.LUT.LUT5           |
+    | p_anonymous_namespace_stage_solve_U0/factor_U/ram_reg_uram_0                                                                                                                                                                                             | BLOCKRAM.URAM.URAM288  |
+    +----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+------------------------+
+
+
+================================================================
+== Place & Route Vivado Reports
+================================================================
++--------------------------+-------------------------------------------------------------------------+
+| Report Type              | Report Location                                                         |
++--------------------------+-------------------------------------------------------------------------+
+| design_analysis          | impl/verilog/report/wmf_cube_swir50_design_analysis_routed.rpt          |
+| failfast                 | impl/verilog/report/wmf_cube_swir50_failfast_routed.rpt                 |
+| power                    | impl/verilog/report/wmf_cube_swir50_power_routed.rpt                    |
+| status                   | impl/verilog/report/wmf_cube_swir50_status_routed.rpt                   |
+| timing                   | impl/verilog/report/wmf_cube_swir50_timing_routed.rpt                   |
+| timing_paths             | impl/verilog/report/wmf_cube_swir50_timing_paths_routed.rpt             |
+| utilization              | impl/verilog/report/wmf_cube_swir50_utilization_routed.rpt              |
+| utilization_hierarchical | impl/verilog/report/wmf_cube_swir50_utilization_hierarchical_routed.rpt |
++--------------------------+-------------------------------------------------------------------------+
+
+

@@ -15,12 +15,14 @@ Changes relative to WMF_CUBE (nothing else differs):
 | FIFO depths spectrum / mean / weights | 188 / 376 / 376 | 50 / 100 / 100 |
 | loop trip-count hints, m_axi depths | for 188 bands | for 50 bands |
 | clock (`hls_config.cfg`) | 10 ns (100 MHz) | **5 ns (200 MHz)** |
-| `WMF_PARTIAL_SUMS` (interleaved double partial sums, ≥ dadd latency) | 8 | 16 (dadd takes 12 cycles at 5 ns) |
+| `WMF_PARTIAL_SUMS` (interleaved double partial sums, ≥ dadd latency) | 8 | 16 (dadd takes 9 cycles at 5 ns on xczu7ev, 12 on xczu4cg) |
 | covariance_update loop counters | `int` | `ap_uint<8>` (`first / 32` becomes a bit slice; the signed divide chain was 4.6 ns) |
 | score per row | `sum / denominator` | `sum * (1 / denominator)`, one divide per column (a 59-cycle divide per row made stage_score the bottleneck at 5 ns; differs by ≤ ~1 ulp) |
 
 The 100 MHz version (10 ns, 8 partial sums, `int` counters, divide per row) and its reports are kept in
-`results_100MHz/`.
+`results_xczu4cg_100MHz/`.
+
+The part is now **xczu7ev-ffvc1156-2-e (ZCU104 board)**; the design was developed on the xczu4cg-sfvc784-1-e.
 
 ## Interface
 
@@ -55,16 +57,32 @@ cd vivado_sim && ./run_sim.sh            # output in run/run_sim.out
 cd ../.. && $P compare_wmf_cube_vs_swir50.py   # -> comparison_wmf_cube_vs_swir50/
 ```
 
-## 200 MHz results
+## ZCU104 results (current part)
 
-| | SWIR50 @ 100 MHz (`results_100MHz/`) | SWIR50 @ 200 MHz |
+Place & route and RTL simulation, reports in `results_zcu104_100MHz/` and `results_zcu104_200MHz/`. Comparison with
+WMF_CUBE: `../COMPARISON.md`.
+
+| | SWIR50 @ 100 MHz | SWIR50 @ 200 MHz |
+|---|---|---|
+| post-route period | 6.209 ns, met | **4.445 ns, met** (~225 MHz) |
+| LUT / FF | 45,707 (20%) / 37,379 (8%) | 53,042 (23%) / 74,628 (16%) |
+| DSP | 101 (6%) | 125 (7%) |
+| BRAM (RAMB36 tiles) / URAM | 5 (1.6%) / 33 (34%) | 5 (1.6%) / 33 (34%) |
+| power (vectorless estimate) | 1.435 W | 2.545 W |
+| xsim: first column / column interval | 564,315 / 203,624 cycles | 620,392 / 221,625 cycles |
+| full scene (1242 columns) | ~2.53 s | **~1.38 s** (1.84× faster) |
+| xsim vs Python int16 (2 columns) | PASS, max\|d\| 4.5e-12 | PASS, max\|d\| 4.5e-12 |
+
+## 200 MHz results on the xczu4cg (earlier part)
+
+| | SWIR50 @ 100 MHz (`results_xczu4cg_100MHz/`) | SWIR50 @ 200 MHz |
 |---|---|---|
 | HLS estimated Fmax | – | 254 MHz (only retargeting the 100 MHz code: 46 MHz) |
 | post-route period | 6.359 ns | **4.198 ns, timing met** (~238 MHz) |
 | LUT | 45,532 (52%) | 52,999 (60%) |
 | FF | 39,099 (22%) | 78,713 (45%) |
 | DSP | 101 (14%) | 125 (17%) |
-| BRAM / URAM | 10 / 33 | 10 / 33 |
+| BRAM (RAMB36 tiles) / URAM | 5 (3.9%) / 33 | 5 (3.9%) / 33 |
 | xsim: first column done | 569,012 cycles | 659,691 cycles |
 | xsim: column interval | 204,905 cycles = 2.05 ms | **231,866 cycles = 1.16 ms** |
 | bottleneck stage | stage_covariance | stage_covariance (183 cycles/row; stage_score 169) |
@@ -77,7 +95,7 @@ ddiv 22 → 59, dsqrt 30 → 57 cycles) and the per-row pipelines drain every ro
 Remaining per-row overhead: covariance_rows spends 183 cycles on 50 + 68 cycles of work; flattening the row loops
 would be the next speed-up.
 
-## Comparison with WMF_CUBE
+## Comparison with WMF_CUBE on the xczu4cg (earlier part)
 
 Same scene (`EMIT_L1B_RAD_001_20240217T052731_2404804_010`), same test columns (600+), xczu4cg-sfvc784-1-e, 10 ns.
 
@@ -107,7 +125,7 @@ Same scene (`EMIT_L1B_RAD_001_20240217T052731_2404804_010`), same test columns (
 | LUT | 43,887 (50%) | 45,532 (52%) |
 | FF | 37,391 (21%) | 39,099 (22%) |
 | DSP | 105 (14%) | 101 (14%) |
-| BRAM | 50 (39%) | **10 (8%)** |
+| BRAM (RAMB36 tiles) | 25 (19.5%) | **5 (3.9%)** |
 | URAM | 37 (77%) | 33 (69%) |
 | post-route period | 7.344 ns (met) | **6.359 ns (met)** |
 
