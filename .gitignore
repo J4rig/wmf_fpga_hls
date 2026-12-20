@@ -47,7 +47,10 @@ __pycache__/
 **/vivado_sim/rtl/
 **/vivado_sim/run/*
 !**/vivado_sim/run/run_sim.out
-!**/results_100MHz/*.out
+!**/results_*/*.out
 
 # Whole-scene score arrays (compare_wmf_cube_vs_swir50.py regenerates them)
 /comparison_wmf_cube_vs_swir50/scores.npz
+
+# Local build queue and work dirs for the ZCU104 runs
+/_build_zcu104/

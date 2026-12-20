@@ -1,0 +1,54 @@
+wmf_cube_vivado2.bin: 1280x2x188, memory image 1949696 bytes (spectrum @0x1d6000, scores @0x1d7000)
+
+****** xsim v2025.2 (64-bit)
+  **** SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+  **** IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+  **** SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+  **** Start of session at: Sat Dec 12 15:30:27 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/tb_wmf_cube_sim/xsim_script.tcl
+# xsim {tb_wmf_cube_sim} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+Loading memory image (1949696 bytes)...
+Starting wmf_cube: 2 columns
+[2500995000] progress: 250000 cycles
+[5000995000] progress: 500000 cycles
+[7500995000] progress: 750000 cycles
+[10000995000] progress: 1000000 cycles
+[12500995000] progress: 1250000 cycles
+[15000995000] progress: 1500000 cycles
+[17500995000] progress: 1750000 cycles
+[20000995000] progress: 2000000 cycles
+[22500995000] progress: 2250000 cycles
+[25000995000] progress: 2500000 cycles
+[27500995000] progress: 2750000 cycles
+[30000995000] progress: 3000000 cycles
+[32500995000] progress: 3250000 cycles
+[32593585000] column 0 finished at cycle 3259259
+[35000995000] progress: 3500000 cycles
+[37500995000] progress: 3750000 cycles
+[40000995000] progress: 4000000 cycles
+[42500995000] progress: 4250000 cycles
+[44679715000] column 1 finished at cycle 4467872
+// Interrupt Monitor : interrupt for ap_done detected @ "44679775000"
+ap_done after 4467880 cycles (44.679 ms at 100 MHz)
+control register: 0x0000020e
+interval column 0 -> 1: 1208613 cycles
+Wrote scores_rtl.hex
+$finish called at time : 44679825 ns : File "/home/jakub/Thesis/Vitis/WMF_CUBE/vivado_sim/tb_wmf_cube.sv" Line 185
+run: Time (s): cpu = 00:00:03 ; elapsed = 06:19:19 . Memory (MB): peak = 1415.102 ; gain = 0.000 ; free physical = 11462 ; free virtual = 15518
+exit
+INFO: xsimkernel Simulation Memory Usage: 375380 KB (Peak: 423504 KB), Simulation CPU Usage: 22759140 ms
+INFO: [Common 17-206] Exiting xsim at Sat Dec 12 21:49:49 2026...
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 6:19:23
+	Maximum resident set size (kbytes): 788820
+cube 1280x2
+RTL vs Python int16      valid pixels 2260, fill mask identical True, mean|d| 5.782e-12, max|d| 3.835e-11
+                         failed pixels 0
+RTL vs Python float64    valid pixels 2260, fill mask identical True, mean|d| 5.214e-04, max|d| 3.133e-03
+  column 0: 1280 valid rows
+  column 1: 980 valid rows
+PASS
